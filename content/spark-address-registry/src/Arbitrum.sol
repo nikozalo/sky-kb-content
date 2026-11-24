@@ -23,20 +23,19 @@ library Arbitrum {
     /*** Spark PAU Core addresses                                                                                   ***/
     /******************************************************************************************************************/
 
-    address internal constant SPARK_BEACON                     = 0x53ecE26171B716e5F4D03eAF70844F0a34E368f7;  // diamond-pau/Beacon.sol@b0b7efd (v1.16.0)
-    address internal constant SPARK_PAU_FACTORY                = 0x182924C99843c16d5525fD160d39fa209978f221;  // diamond-pau/PAUFactory.sol@b0b7efd (v1.16.0)
-    address internal constant SPARK_ADMINISTERED_AGENT_FACTORY = 0x9A56C59453a2fBAe01Ba46045441490e5C7a664d;  // pau-administered-agent/AdministeredAgentFactory.sol@6d09622 (v1.1.0)
+    address internal constant SPARK_BEACON      = 0xd4E518B9874a3DFa5EcE965342b51e6CCc3c216F;  // diamond-pau/Beacon.sol@b0b7efd (v1.16.0)
+    address internal constant SPARK_PAU_FACTORY = 0x06EC2e7548CD07cEEEe5217c75F832bcbAd23ddE;  // diamond-pau/PAUFactory.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
     /*** Spark PAU Facets addresses                                                                                 ***/
     /******************************************************************************************************************/
 
-    address internal constant AAVE_FACET           = 0x9f622D74FD49fe7204805B14824eF01B1Cf04333;  // diamond-pau/AaveFacet.sol@b0b7efd (v1.16.0)
+    address internal constant AAVE_FACET           = 0x87283A01Ea95c419823e25dF9873d75B69a26cD6;  // diamond-pau/AaveFacet.sol@b0b7efd (v1.16.0)
     address internal constant CCTP_FACET           = 0xeCCA0D296Cb133081d41E9772B60D57F5fd2798E;  // diamond-pau/CCTPFacet.sol@cbf71b2 (v1.14.0)
     address internal constant ERC4626_FACET        = 0x56220DA4409CA775d574EF3E28Ab584E9c089e9a;  // diamond-pau/ERC4626Facet.sol@b0b7efd (v1.16.0)
-    address internal constant LAYER_ZERO_FACET     = 0x21783460499b5a4b2fEA8c9c9B7833420aE5a560;  // diamond-pau/LayerZeroFacet.sol@b0b7efd (v1.16.0)
+    address internal constant LAYER_ZERO_FACET     = 0x07E815d85C633513046F414fA615cfc9c52369EF;  // diamond-pau/LayerZeroFacet.sol@b0b7efd (v1.16.0)
     address internal constant SPARK_VAULT_FACET    = 0xa293a5CAdC903B005af0cc531BFEEc05213d233C;  // diamond-pau/SparkVaultFacet.sol@b0b7efd (v1.16.0)
-    address internal constant TRANSFER_ASSET_FACET = 0xe94A71345C2774f48fE1D6FEa23FdCf906668897;  // diamond-pau/TransferAssetFacet.sol@b0b7efd (v1.16.0)
+    address internal constant TRANSFER_ASSET_FACET = 0xE86548955Ced4d942C794AC506736769Efc18178;  // diamond-pau/TransferAssetFacet.sol@b0b7efd (v1.16.0)
     address internal constant UNISWAP_V4_FACET     = 0x0260Cd3aC811928696f36c1ff085823c21B4D671;  // diamond-pau/UniswapV4Facet.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
@@ -113,12 +112,17 @@ library Arbitrum {
     /*** Multisig addresses                                                                                         ***/
     /******************************************************************************************************************/
 
+    // Operational Multisigs
+    address internal constant ALM_RELAYER_MULTISIG   = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
+    address internal constant SPARK_REWARDS_MULTISIG = 0xF649956f43825d4d7295a50EDdBe1EDC814A3a83;
+
+    // Administered Agents Multisigs
+    address internal constant SPARK_LOW_THRESHOLD_MULTISIG    = 0xeC7edCD85460018BA71823076343Cd8D1721972b;
+    address internal constant SPARK_MEDIUM_THRESHOLD_MULTISIG = 0x71c738C6838A5491d9b9226eCBc2E74794855153;
+
+    // Emergency Multisigs
     address internal constant ALM_BACKSTOP_RELAYER_MULTISIG = 0x8Cc0Cb0cfB6B7e548cfd395B833c05C346534795;
     address internal constant ALM_FREEZER_MULTISIG          = 0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431;
-    address internal constant ALM_RELAYER_MULTISIG          = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
-    address internal constant PAU_GRANTOR_MULTISIG          = 0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514;
-
-    address internal constant SPARK_REWARDS_MULTISIG = 0xF649956f43825d4d7295a50EDdBe1EDC814A3a83;
 
     /*******************************************************************************************************************
 
@@ -128,6 +132,14 @@ library Arbitrum {
     ██╔══╝   ██╔██╗    ██║   ██╔══╝  ██╔══██╗██║╚██╗██║██╔══██║██║
     ███████╗██╔╝ ██╗   ██║   ███████╗██║  ██║██║ ╚████║██║  ██║███████╗
     ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝
+
+    /******************************************************************************************************************/
+    /*** Multisigs                                                                                                  ***/
+    /******************************************************************************************************************/
+
+    // Administered Agents Multisigs
+    address internal constant SOTER_GRANTOR_MULTISIG = 0x97EC6398e5dD047BA3223cFC017bFC6436Ac3Fe7;
+    address internal constant SOTER_REVOKER_MULTISIG = 0x747BF29B189e2a070a921Af7Cf65681E3d5F5967;
 
     /******************************************************************************************************************/
     /*** Token addresses                                                                                            ***/

@@ -23,20 +23,19 @@ library Ethereum {
     /*** Spark PAU Core addresses                                                                                   ***/
     /******************************************************************************************************************/
 
-    address internal constant SPARK_BEACON                     = 0xd47230358AB6c52A0a988150Ac4Ab888FE8B7786;  // diamond-pau/Beacon.sol@cbf71b2 (v1.14.0)
-    address internal constant SPARK_PAU_FACTORY                = 0x099a9044c1e9e621A607Ab3a58dd302966788bB5;  // diamond-pau/PAUFactory.sol@b0b7efd (v1.16.0)
-    address internal constant SPARK_ADMINISTERED_AGENT_FACTORY = 0x73EE3d0398BaF9ef5731Eb35ea7BFa7B741067b4;  // pau-administered-agent/AdministeredAgentFactory.sol@6d09622 (v1.1.0)
+    address internal constant SPARK_BEACON      = 0xd47230358AB6c52A0a988150Ac4Ab888FE8B7786;  // diamond-pau/Beacon.sol@cbf71b2 (v1.14.0)
+    address internal constant SPARK_PAU_FACTORY = 0x099a9044c1e9e621A607Ab3a58dd302966788bB5;  // diamond-pau/PAUFactory.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
     /*** Spark PAU Facets addresses                                                                                 ***/
     /******************************************************************************************************************/
 
-    address internal constant AAVE_FACET           = 0x55cD34bE6Bf0de37E908B076dfEA2CaeF6f5ef5B;  // diamond-pau/AaveFacet.sol@b0b7efd (v1.16.0)
+    address internal constant AAVE_FACET           = 0x8CE890A96a193ff2DD4B2eA3C682326F655f6b62;  // diamond-pau/AaveFacet.sol@5c5ad6a (v1.13.0)
     address internal constant CCTP_FACET           = 0xADf62692340e46EF90336f2e75ce3b37f1148873;  // diamond-pau/CCTPFacet.sol@5c5ad6a (v1.13.0)
     address internal constant ERC4626_FACET        = 0x1dCA18608c89174181153E786778705b4A0E1a06;  // diamond-pau/ERC4626Facet.sol@5c5ad6a (v1.13.0)
-    address internal constant LAYERZERO_FACET      = 0x8AEb6C95D842F8bc12CA4341dD014047D964a5c0;  // diamond-pau/LayerZeroFacet.sol@b0b7efd (v1.16.0)
+    address internal constant LAYERZERO_FACET      = 0xA0c323a0acb20F259eA4ff343319D450BE6472e5;  // diamond-pau/LayerZeroFacet.sol@5c5ad6a (v1.13.0)
     address internal constant SPARK_VAULT_FACET    = 0xff0d19920E207e3A17eb5A2E5bA3AFA44836362b;  // diamond-pau/SparkVaultFacet.sol@5c5ad6a (v1.13.0)
-    address internal constant SWAP_ASSET_FACET     = 0xdEF461199cAd81c65AbA3Ab406743fC40c68C5B6;  // diamond-pau/SwapAssetFacet.sol@b0b7efd (v1.16.0)
+    address internal constant SWAP_ASSET_FACET     = 0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79;  // diamond-pau/SwapAssetFacet.sol@b0b7efd (v1.16.0)
     address internal constant TRANSFER_ASSET_FACET = 0x4DA7608C331b8f135df5b985018933780eCd089D;  // diamond-pau/TransferAssetFacet.sol@5c5ad6a (v1.13.0)
 
     /******************************************************************************************************************/
@@ -59,7 +58,7 @@ library Ethereum {
     address internal constant SPARK_VAULT_V2_SPUSDT  = 0xe2e7a17dFf93280dec073C995595155283e3C372;  // openzeppelin-contracts/ERC1967Proxy.sol@c64a1edb (v5.4.0)
 
     /******************************************************************************************************************/
-    /*** Spark SPUSDC Seggregated PAU addresses                                                                     ***/
+    /*** Spark SPUSDC Segregated PAU addresses                                                                      ***/
     /******************************************************************************************************************/
 
     address internal constant SPUSDC_PAU_ACCESS_CONTROLS    = 0x36F61446638BE126a189689552f38159d30f95ef;  // diamond-pau/AccessControls.sol@cbf71b2 (v1.14.0)
@@ -136,6 +135,12 @@ library Ethereum {
     ╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═════╝
 
     /******************************************************************************************************************/
+    /*** Wallet addresses                                                                                           ***/
+    /******************************************************************************************************************/
+
+    address internal constant PLANNER_WALLET = 0x062cE42caE04c51D04E77e3D64cc8953a2296FfE;
+
+    /******************************************************************************************************************/
     /*** Spark stSPK address                                                                                        ***/
     /******************************************************************************************************************/
 
@@ -161,6 +166,10 @@ library Ethereum {
     address internal constant SPARK_REWARDS_MULTISIG            = 0xF649956f43825d4d7295a50EDdBe1EDC814A3a83;
     address internal constant SPARKLEND_REWARDS_MULTISIG        = 0x8076807464DaC94Ac8Aa1f7aF31b58F73bD88A27;
     address internal constant SPK_BRIDGING_AND_STAKING_MULTISIG = 0x7a27a9f2A823190140cfb4027f4fBbfA438bac79;
+
+    // Administered Agents Multisigs
+    address internal constant SPARK_LOW_THRESHOLD_MULTISIG    = 0xeC7edCD85460018BA71823076343Cd8D1721972b;
+    address internal constant SPARK_MEDIUM_THRESHOLD_MULTISIG = 0x71c738C6838A5491d9b9226eCBc2E74794855153;
 
     // Custodial Multisigs
     address internal constant SPARK_ASSET_FOUNDATION_MULTISIG   = 0xEabCb8C0346Ac072437362f1692706BA5768A911;
@@ -198,6 +207,14 @@ library Ethereum {
     ██╔══╝   ██╔██╗    ██║   ██╔══╝  ██╔══██╗██║╚██╗██║██╔══██║██║
     ███████╗██╔╝ ██╗   ██║   ███████╗██║  ██║██║ ╚████║██║  ██║███████╗
     ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝
+
+    /******************************************************************************************************************/
+    /*** Multisigs                                                                                                  ***/
+    /******************************************************************************************************************/
+
+    // Administered Agents Multisigs
+    address internal constant SOTER_GRANTOR_MULTISIG = 0x97EC6398e5dD047BA3223cFC017bFC6436Ac3Fe7;
+    address internal constant SOTER_REVOKER_MULTISIG = 0x747BF29B189e2a070a921Af7Cf65681E3d5F5967;
 
     /******************************************************************************************************************/
     /*** Token addresses                                                                                            ***/
