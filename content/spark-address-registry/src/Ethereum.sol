@@ -27,6 +27,14 @@ library Ethereum {
     address internal constant SPARK_PAU_FACTORY = 0x099a9044c1e9e621A607Ab3a58dd302966788bB5;  // diamond-pau/PAUFactory.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
+    /*** Spark Administered Agent addresses                                                                         ***/
+    /******************************************************************************************************************/
+
+    address internal constant PLANNER_ADMINISTERED_AGENT = 0x9439560FA9a4751CF011d398fDFb6d70ec25ba6c;  // pau-administered-agent/AdministeredAgent.sol@6d09622 (v1.1.0)
+    address internal constant SPARK_ADMINISTERED_AGENT   = 0x7c9879C80B3B00D3965545e751784f44a3376098;  // pau-administered-agent/AdministeredAgent.sol@6d09622 (v1.1.0)
+    address internal constant SLL_ADMINISTERED_AGENT     = 0x6C8d1618e051160445dA2590Bb8E5156d8743eAE;  // pau-administered-agent/AdministeredAgent.sol@6d09622 (v1.1.0)
+
+    /******************************************************************************************************************/
     /*** Spark PAU Facets addresses                                                                                 ***/
     /******************************************************************************************************************/
 
@@ -42,10 +50,18 @@ library Ethereum {
     /*** Spark Liquidity Layer addresses                                                                            ***/
     /******************************************************************************************************************/
 
-    address internal constant ALM_CONTROLLER      = 0x5c46Fc65855c0C7465a1EA85EEA0B24B601502D3;  // spark-alm-controller/MainnetController.sol@984ec54 (v1.10.0)
+    address internal constant ALM_CONTROLLER      = 0xc953972Cd006d1f12686fd7185c6D443b15900Cd;  // spark-alm-controller/MainnetController.sol@9c7dffe (v1.11.0)
     address internal constant ALM_PROXY           = 0x1601843c5E9bC251A3272907010AFa41Fa18347E;  // spark-alm-controller/ALMProxy.sol@6058f68 (v1.0.0)
     address internal constant ALM_PROXY_FREEZABLE = 0xe5c6318456a7Cb6f74f93B4eee4616dB5fcef699;  // diamond-pau/ALMProxyFreezable.sol@a84fe96 (v1.12.0)
     address internal constant ALM_RATE_LIMITS     = 0x7A5FD5cf045e010e62147F065cEAe59e5344b188;  // spark-alm-controller/RateLimits.sol@6058f68 (v1.0.0)
+
+    /******************************************************************************************************************/
+    /*** SLL PAU addresses                                                                                          ***/
+    /******************************************************************************************************************/
+
+    address internal constant SLL_PAU_ACCESS_CONTROLS = 0x113CcAE7b41752A86247da68Aa385d3C9e4b9bfc;  // diamond-pau/AccessControls.sol@b0b7efd (v1.16.0)
+    address internal constant SLL_PAU_CONTROLLER      = 0x27d6e586b81ec506B620D80Dfd59eB810dC1e988;  // diamond-pau/Controller.sol@b0b7efd (v1.16.0)
+    address internal constant SLL_PAU_RATE_LIMITS     = 0x03ab480f320fdb14a2e17eD7aaE230acf7bA7661;  // diamond-pau/RateLimits.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
     /*** Spark Vault V2 addresses                                                                                   ***/
@@ -65,7 +81,16 @@ library Ethereum {
     address internal constant SPUSDC_PAU_ADMINISTERED_AGENT = 0xD30faA074D023af8525750561beC2Aa181562866;  // pau-administered-agent/AdministeredAgent.sol@bfaaf70 (v1.0.0)
     address internal constant SPUSDC_PAU_ALM_PROXY          = 0x8D719A830b00e5571db00D173505CD56c0Ec224a;  // diamond-pau/ALMProxy.sol@cbf71b2 (v1.14.0)
     address internal constant SPUSDC_PAU_CONTROLLER         = 0x4623cdEf0FB92499fd20f710318Cf17B8a7EB6bC;  // diamond-pau/Controller.sol@cbf71b2 (v1.14.0)
-    address internal constant SPUSDC_PAU_RATELIMITS         = 0x222712581c3631DDF938f98Dab29a6D098ec6829;  // diamond-pau/RateLimits.sol@cbf71b2 (v1.14.0)
+    address internal constant SPUSDC_PAU_RATE_LIMITS        = 0x222712581c3631DDF938f98Dab29a6D098ec6829;  // diamond-pau/RateLimits.sol@cbf71b2 (v1.14.0)
+
+    /******************************************************************************************************************/
+    /*** Spark SPUSDT Segregated PAU addresses                                                                      ***/
+    /******************************************************************************************************************/
+
+    address internal constant SPUSDT_PAU_ACCESS_CONTROLS = 0x77cE4402F2e010790EdAfE523BdCB21576164FA4;  // diamond-pau/AccessControls.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDT_PAU_ALM_PROXY       = 0x982e90885e21cfDE0557A96bac1a65Fdafc0D29b;  // diamond-pau/ALMProxy.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDT_PAU_CONTROLLER      = 0x7AF1b9f9c505AA96a80455C79b90076cD6fC6b1B;  // diamond-pau/Controller.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDT_PAU_RATE_LIMITS     = 0xf5D3Fa896A15e824cab4CdB1bCA5fc4C35F6fe53;  // diamond-pau/RateLimits.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
     /*** Spark Intents addresses                                                                                    ***/
