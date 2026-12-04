@@ -21,7 +21,7 @@ If this executive proposal passes, the following **actions** will occur within t
 - The MKR-SKY Delayed Upgrade Penalty will be increased.
 - WBTC liquidation `kick` incentives will be decreased.
 - A Grove funding transfer will be executed.
-- Two new facets will be whitelisted on the Sky Beacon.
+- NFATPrimeFacet and NFATHaloFacet will be whitelisted on the Sky Beacon.
 - SwapAssetFacet will be registered and the cBEAM will be activated for Spark's SLL DPAU.
 - The cBEAM for Test Halo's DPAU will be activated.
 - A DAO Resolution to appoint Fortification Foundation as supervisor of RWAF will be approved.
