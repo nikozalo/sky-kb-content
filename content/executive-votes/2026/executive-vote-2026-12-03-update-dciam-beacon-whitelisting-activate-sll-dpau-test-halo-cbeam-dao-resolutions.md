@@ -2,7 +2,7 @@
 title: Template - [Executive Vote] DC-IAM Parameter Updates, Delayed Upgrade Penalty Increase, WBTC Liquidation Incentive Decrease, Grove Funding Transfer, Facet Whitelisting, Spark Liquidity Layer DPAU Facet Whitelist and cBEAM Activation, cBEAM Activation for Test Halo DPAU, DAO Resolutions, Update Safe Harbor Agreement, Test Halo and Prime Agent Proxy Spells - December 3, 2026
 summary: Increase DC-IAM parameters for Osero, increase the MKR-SKY Delayed Upgrade Penalty, decrease WBTC liquidation kick incentives, execute a funding transfer for Grove, whitelist NFATPrimeFacet and NFATHaloFacet on the Sky Beacon, register SwapAssetFacet and activate the cBEAM for the Spark SLL DPAU, activate the cBEAM for the Test Halo DPAU, approve two DAO Resolutions, update the Safe Harbor Agreement, whitelist proxy spells for Test Halo, Spark, and Osero.
 date: 2026-12-03T00:00:00.000Z
-address: "$spell_address"
+address: "0x0EC60CeA8aEf962C25a57ee5E3eF38100212Bf68"
 ---
 
 # [Executive Proposal] DC-IAM Parameter Updates, Delayed Upgrade Penalty Increase, WBTC Liquidation Incentive Decrease, Grove Funding Transfer, Facet Whitelisting, Spark Liquidity Layer DPAU Facet Whitelist and cBEAM Activation, cBEAM Activation for Test Halo DPAU, DAO Resolutions, Update Safe Harbor Agreement, Test Halo and Prime Agent Proxy Spells - December 3, 2026
