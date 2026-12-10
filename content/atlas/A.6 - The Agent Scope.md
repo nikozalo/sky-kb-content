@@ -2673,7 +2673,7 @@ The documents herein list the rate limits for the Spark Diamond PAU deployments.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 377cd36c-d686-4ffb-adfa-1797026d9d7f -->
 
-The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 82ca150f-9b76-4225-9426-18236a155ff2 -->
 
@@ -2690,7 +2690,7 @@ The maximum amount of USDC that can be bridged from the Arbitrum ALM Proxy to th
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2 - Base [Core]  <!-- UUID: 88c9fce7-e442-44f5-b2cc-aec37a1f7b33 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 10e1ccf4-86c0-4f9c-9a8c-aa56775b999a -->
 
@@ -2707,7 +2707,7 @@ The maximum amount of USDC that can be bridged from the Base ALM Proxy to the Et
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 59d9aea4-8549-4a05-a227-28c1902ec1e3 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3.1 - USDS Swap Initiation Limit [Core]  <!-- UUID: 8235f221-6df6-438e-8a0d-199a035e0b8c -->
 
@@ -2880,7 +2880,7 @@ The documents herein define the roles and permissions of the Spark Diamond PAU d
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 25e313e8-0df4-4198-85f7-a133d81e562f -->
 
-The documents herein define the roles and permissions of the Arbitrum Diamond PAU. The existing ForeignController and its role configuration remain in service independently.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Arbitrum. The existing ForeignController and its role configuration remain in service independently.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1.1 - Default Admin Role [Core]  <!-- UUID: cf2088f4-c708-4b07-96f1-c040659a2ac7 -->
 
@@ -2922,7 +2922,7 @@ The Spark Planner Administered Agent is shared by the Arbitrum Spark Liquidity L
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2 - Base [Core]  <!-- UUID: 9f23570b-83ac-4513-a431-6582576e8a57 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Base. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Base. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2.1 - Default Admin Role [Core]  <!-- UUID: bfc31251-e9ad-4d87-bb1b-3c20763dfa6d -->
 
@@ -2951,7 +2951,7 @@ The Grantor is authorized to add actors to the AdministeredAgent. The grantor is
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 49059a7d-c818-48ee-b20c-67c218ffa5d7 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Ethereum Mainnet. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Ethereum Mainnet. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3.1 - Default Admin Role [Core]  <!-- UUID: 6a3ed36e-869b-4609-9550-87d4a9dfc666 -->
 
@@ -7944,12 +7944,12 @@ The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: bc677cbb-3f76-480e-8027-a101141ec8c3 -->
 
-The Allocator role is held by the following entities at the corresponding addresses:
+The Allocator role is held at the following addresses:
 
 | Entity | Address |
 | --- | --- |
 | Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
-| spUSDC PAU Administered Agent | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
+| Spark | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.2 - Timelocks [Core]  <!-- UUID: b93cbb1b-486d-4129-8973-8af04ef00207 -->
 
@@ -16784,7 +16784,7 @@ The LIMIT_USDC_TO_USDS RateLimitID is: `0x87835797fec2ad9575bc1a7035e3c27b8a8b7d
 
 ###### A.6.1.1.2.2.6.1.2.1.1.3.3 - Diamond PAU Rate Limits [Core]  <!-- UUID: c5d3d2f9-cd88-4b00-a6df-da369c27674f -->
 
-The documents herein list the controller-wide rate limits for the Grove Diamond PAU on Ethereum Mainnet. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Grove Diamond PAU on Ethereum Mainnet. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 The limits specified in [A.6.1.1.2.2.6.1.2.1.1.3.3.2 - USDS Burn Maximum](a444f64b-519a-4e52-a538-395c9ee04956) and [A.6.1.1.2.2.6.1.2.1.1.3.3.4 - USDC For USDS Swap Maximum](6ca30d6e-df7f-47f9-93c3-b20bae6762a3) are an exception set to `Unlimited` by a Grove Spell.
 
@@ -17035,7 +17035,7 @@ The `CANCELLER_ROLE` on the OpenZeppelin `TimelockController` holding the `OWNER
 
 ###### A.6.1.1.2.2.6.1.2.2.1.1.3 - Diamond PAU Role Hierarchy And Permissions [Core]  <!-- UUID: c4149166-7e65-48d3-81f9-177a4f3f6364 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Diamond PAU. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.2.2.6.1.2.2.1.1.3.1 - Default Admin Role [Core]  <!-- UUID: 987dc000-4453-4beb-93b3-aad8a4d819fc -->
 
@@ -23213,7 +23213,7 @@ Total exposure through this Instance may not exceed 1,500,000,000 USDS.
 
 ###### A.6.1.1.2.2.6.1.3.1.14.1.2.5.2 - CRR [Core]  <!-- UUID: ea4b41a7-1ce9-4bf9-bd71-3cfadd9ce8e0 -->
 
-The CRR for this Instance, as specified in [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9), is 0.5%.
+The CRR for this Instance (see [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9)) is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 ###### A.6.1.1.2.2.6.1.3.1.14.1.2.5.3 - Rate Limits [Core]  <!-- UUID: 6487bd5d-34d0-4430-81fa-99c644abae0f -->
 
@@ -24326,7 +24326,7 @@ Total USDG exposure may not exceed 100 million USDS.
 
 ###### A.6.1.1.2.2.6.1.3.7.1.1.2.5.2 - CRR [Core]  <!-- UUID: 29aa32da-c270-4ebd-82f3-3ecfd483dd6d -->
 
-The CRR for this Instance, as specified in [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9), applies to the approved spUSDG/USDG market and is initialized at 3%, decreasing linearly to 0.65% over the four (4) weeks following its onboarding. Any allocation to the syrupUSDG/USDG market, which is not approved, is subject to a 100% CRR.
+The CRR for this Instance (see [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9)) applies to the approved spUSDG/USDG market and is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870). Any allocation to the syrupUSDG/USDG market, which is not approved, is subject to a 100% CRR.
 
 ###### A.6.1.1.2.2.6.1.3.7.1.1.3 - Instance-specific Operational Processes [Core]  <!-- UUID: fdc10843-70fb-444c-99a5-6bc104898fda -->
 
@@ -30588,36 +30588,7 @@ This Instance’s associated Instance Configuration Document is located at [A.6.
 
 ###### A.6.1.1.4.2.5.1.1.4 - In Progress Invocations Directory [Core]  <!-- UUID: 95beed80-4199-4c08-82bd-0ae7827c98b0 -->
 
-This document contains a Directory of all prospective Instances of the Distribution Reward Primitive whose Invocation is currently in progress. Invocations that are completed successfully are moved to [A.6.1.1.4.2.5.1.1.2 - Active Instances Directory](c6275b51-9ee0-49df-a4ea-33a24cd2c752),; whereas failed Invocations are Archived in [A.6.1.1.4.2.5.1.1.5 - Hub Data Repository](86d7913a-b8d0-42a8-a6b7-02c190e74373).
-
-###### A.6.1.1.4.2.5.1.1.4.1 - MetaMask [Core]  <!-- UUID: 91c685ab-75fb-4bd4-ad68-b9a26afc1962 -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.1 - MetaMask Instance Configuration Document](d43ec3dd-96bf-419f-8387-f85615e6bcc5).
-
-###### A.6.1.1.4.2.5.1.1.4.2 - InstaDapp [Core]  <!-- UUID: 915e98d4-8cec-4598-8906-d9cff11ac5aa -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.2 - InstaDapp Instance Configuration Document](e870392a-2552-41ca-a148-4be47d34bac7).
-
-###### A.6.1.1.4.2.5.1.1.4.3 - Gnosis Protocol [Core]  <!-- UUID: d901f747-bd11-4359-b7d3-05752098586e -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.3 - Gnosis Protocol Instance Configuration Document](34cde6e0-89a1-44a4-9ce1-58873b83c63b).
-
-###### A.6.1.1.4.2.5.1.1.4.4 - Piku.co [Core]  <!-- UUID: befc9c75-0263-443d-b662-fe667a645d79 -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.4 - Piku.co Instance Configuration Document](bc145261-ff5d-4937-abbd-0719390ff124).
+This document contains a Directory of all prospective Instances of the Distribution Reward Primitive whose Invocation is currently in progress. Invocations that are completed successfully are moved to [A.6.1.1.4.2.5.1.1.2 - Active Instances Directory](c6275b51-9ee0-49df-a4ea-33a24cd2c752), whereas failed Invocations are Archived in [A.6.1.1.4.2.5.1.1.5 - Hub Data Repository](86d7913a-b8d0-42a8-a6b7-02c190e74373).
 
 ###### A.6.1.1.4.2.5.1.1.5 - Hub Data Repository [Core]  <!-- UUID: 86d7913a-b8d0-42a8-a6b7-02c190e74373 -->
 
@@ -30630,6 +30601,346 @@ The subtrees for archived Invocations and Instances of the Distribution Reward P
 ###### A.6.1.1.4.2.5.1.1.5.1.1 - Failed Invocations [Core]  <!-- UUID: 9e28ce11-cd68-4c1a-b872-eae49dc4887e -->
 
 The subtrees for failed Invocations of the Distribution Reward Primitive are stored here.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1 - MetaMask Instance Configuration Document [Core]  <!-- UUID: d43ec3dd-96bf-419f-8387-f85615e6bcc5 -->
+
+The documents herein contain the Instance Configuration Document for the MetaMask Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1 - Parameters [Core]  <!-- UUID: f46ff617-d495-402f-a3dc-f4822a018b19 -->
+
+The documents herein define the parameters of the MetaMask Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1.1 - Reward Code [Core]  <!-- UUID: c3f4fb9f-9af6-495d-8261-04bd19c8c552 -->
+
+`1005`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1.2 - Tracking Methodology [Core]  <!-- UUID: 98906b92-72db-4f7e-ac79-053a92728025 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1.3 - Custom Instance Parameters [Core]  <!-- UUID: fc5ec9c3-fad3-455d-8cb8-8be082ea388e -->
+
+The documents herein define the custom parameters of the MetaMask Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2 - Operational Process Definition [Core]  <!-- UUID: 81e97a1c-9bf1-4038-be0e-4eece0a2f88b -->
+
+The documents herein define the process for the ongoing management of the MetaMask Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.1 - Routine Protocol [Core]  <!-- UUID: 02c6ffc8-5fdc-4a1f-8037-a6a1aeb5e51c -->
+
+This document defines the protocol for routine ongoing management of the MetaMask Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.1.1 - Agent Customizations [Core]  <!-- UUID: e739cfa7-90c6-49f2-9b03-ea4744e7f2e9 -->
+
+The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 167f2753-e45f-4d55-b182-2c17c4f1e2c5 -->
+
+The documents herein define the protocol for non-routine ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.3 - Emergency Protocol [Core]  <!-- UUID: 6c02ae31-2313-46ff-9232-2875186e0255 -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3 - Data Repository [Core]  <!-- UUID: a4a10d71-42f8-49f3-9eeb-dda2ceb1332a -->
+
+The documents herein contain data relevant to the MetaMask Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 6296fedf-c2f4-4cdc-a16f-a2b0e8bd19bc -->
+
+The Distribution Reward payments for the MetaMask Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 20376e25-f067-400e-be73-dc2552766c47 -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: ded05ed5-e470-4cbc-b3f0-c7d8cd928584 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: aa0ea344-4e89-4b6e-8c32-afc5c19cf8d0 -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: b537c8e2-92b6-4d2f-88ff-337acb1e8357 -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2 - Gnosis Protocol Instance Configuration Document [Core]  <!-- UUID: 34cde6e0-89a1-44a4-9ce1-58873b83c63b -->
+
+The documents herein contain the Instance Configuration Document for the Gnosis Protocol Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1 - Parameters [Core]  <!-- UUID: a8cf666e-2fb6-4830-bc53-5005e0111408 -->
+
+The documents herein define the parameters of the Gnosis Protocol Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1.1 - Reward Code [Core]  <!-- UUID: 96af997a-cd62-41f4-9e32-c5a9dd243f37 -->
+
+`1050`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1.2 - Tracking Methodology [Core]  <!-- UUID: 07ec38da-a0ca-468e-83b7-2059ad5e4016 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 6fc01270-3033-45b4-8e88-79751b36448c -->
+
+The documents herein define the custom parameters of the Gnosis Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2 - Operational Process Definition [Core]  <!-- UUID: fac720c6-f7d2-410c-80bb-8b68c77cdd7c -->
+
+The documents herein define the process for the ongoing management of the Gnosis Protocol Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.1 - Routine Protocol [Core]  <!-- UUID: 34d65ab5-5a03-42a6-848d-ace67c5e9ab0 -->
+
+This document defines the protocol for routine ongoing management of the Gnosis Protocol Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.1.1 - Agent Customizations [Core]  <!-- UUID: 423d68eb-6fdd-44f4-9bd0-885b44abdd6d -->
+
+The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 9b770474-14bd-4846-8813-4df2bfa77a8f -->
+
+The documents herein define the protocol for non-routine ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.3 - Emergency Protocol [Core]  <!-- UUID: 06e37d7d-f130-4b78-b207-32769d75c9db -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3 - Data Repository [Core]  <!-- UUID: 1bd8546a-db64-46e5-9271-efc314b0a374 -->
+
+The documents herein contain data relevant to the Gnosis Protocol Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 32c6b23b-8c5f-4798-97e2-84248365365d -->
+
+The Distribution Reward payments for the Gnosis Protocol Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 3dd71633-a629-47af-b806-f7930f1332da -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: efbea98b-9063-4706-a467-050eb2594339 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 985b10b4-837a-48c6-884b-80de88e2462a -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 802462c0-d9d1-42fa-8729-54135634f7f5 -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3 - InstaDapp Instance Configuration Document [Core]  <!-- UUID: e870392a-2552-41ca-a148-4be47d34bac7 -->
+
+The documents herein contain the Instance Configuration Document for the InstaDapp Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1 - Parameters [Core]  <!-- UUID: 58b69a0b-a8f3-40cd-bc36-154aa61d8f0c -->
+
+The documents herein define the parameters of the InstaDapp Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1.1 - Reward Code [Core]  <!-- UUID: d57c7da4-c5dd-4e11-b5a3-d08aafdaa65f -->
+
+`1006`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1.2 - Tracking Methodology [Core]  <!-- UUID: 1dcac5c2-21ec-4714-bf77-f861a851aec4 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 5c7380f4-bb98-4dcc-81de-0f02d4e71bbc -->
+
+The documents herein define the custom parameters of the InstaDapp Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2 - Operational Process Definition [Core]  <!-- UUID: 64113652-22f2-487b-b170-675ed1e25741 -->
+
+The documents herein define the process for the ongoing management of the InstaDapp Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.1 - Routine Protocol [Core]  <!-- UUID: c458078b-ffba-428e-950a-9c20a64967d4 -->
+
+This document defines the protocol for routine ongoing management of the InstaDapp Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.1.1 - Agent Customizations [Core]  <!-- UUID: ae59d85f-0a27-461d-a2ef-4b10dd597fee -->
+
+The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 7a34becd-4afd-405c-bfb2-a367568c516f -->
+
+The documents herein define the protocol for non-routine ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.3 - Emergency Protocol [Core]  <!-- UUID: 060f50d5-e37f-430a-a103-a06c6b880c63 -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3 - Data Repository [Core]  <!-- UUID: 0d530623-4cf8-4046-ac19-5a2095a805d2 -->
+
+The documents herein contain data relevant to the InstaDapp Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 38f84680-46ff-400b-baeb-62a0684d2aa7 -->
+
+The Distribution Reward payments for the InstaDapp Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: a75fa6c5-8d93-43fe-acad-dfb07e226668 -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 28b69d1f-44d3-4b97-8aff-809513145245 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 1d995038-ec86-4f39-a02c-21ee651dd3cc -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 1438c4e7-e15b-443c-b9c6-dcdde63920c6 -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4 - Piku.co Instance Configuration Document [Core]  <!-- UUID: bc145261-ff5d-4937-abbd-0719390ff124 -->
+
+The documents herein contain the Instance Configuration Document for the Piku.co Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1 - Parameters [Core]  <!-- UUID: 79da10fb-e6c0-491f-8e18-80edc9e642ad -->
+
+The documents herein define the parameters of the Piku.co Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1.1 - Reward Code [Core]  <!-- UUID: e2a11959-ddcf-4b85-b093-92e2924f2d85 -->
+
+`1010`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1.2 - Tracking Methodology [Core]  <!-- UUID: 2785cf23-1be4-4c83-b50e-be57a30c1a79 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 0f252ad2-ea66-49a4-9ff5-10d9bb222532 -->
+
+The documents herein define the custom parameters of the Piku.co Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2 - Operational Process Definition [Core]  <!-- UUID: 78aaaa71-7843-4910-aefe-6ba166cbbb0d -->
+
+The documents herein define the process for the ongoing management of the Piku.co Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.1 - Routine Protocol [Core]  <!-- UUID: a08670ae-0bc5-4424-9b65-38db64441e8d -->
+
+This document defines the protocol for routine ongoing management of the [Piku.co](http://Piku.co) Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.1.1 - Agent Customizations [Core]  <!-- UUID: af262fdb-d5ac-4a53-9ca5-47e0448f7ff4 -->
+
+The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 4eee5be9-976e-4899-8444-a73c41a952e7 -->
+
+The documents herein define the protocol for non-routine ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.3 - Emergency Protocol [Core]  <!-- UUID: 316c7704-f588-430a-bc71-6a0730810e54 -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3 - Data Repository [Core]  <!-- UUID: 07bcf5db-08bd-4091-9416-38e2561e992b -->
+
+The documents herein contain data relevant to the Piku.co Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: a1f69b33-8bd2-4c68-b4d5-6b8d34ed763e -->
+
+The Distribution Reward payments for the Piku.co Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: e05bf544-6a9c-42f5-9135-01a41887a75f -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 55ab7dfa-57e5-49d2-9dc3-05b0bfe14d04 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: e0517981-c05e-4f31-b8e0-51a690853132 -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 49aa9d18-aa7e-464d-a965-f56fd014c02f -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
 
 ###### A.6.1.1.4.2.5.1.1.5.1.2 - Suspended Instances [Core]  <!-- UUID: 6e3010db-596c-478b-9aed-8fb4222a53d1 -->
 
@@ -31534,362 +31845,6 @@ Summer.fi - `0xC7b548AD9Cf38721810246C079b2d8083aba8909`
 
 The in progress Invocations of the Distribution Reward Primitive are contained herein. Once an Invocation is successfully completed, its subtree will be moved to [A.6.1.1.4.2.5.1.2 - Active Instances](cb0709e4-c51d-45cc-b385-0c20a0bf4b25).
 
-###### A.6.1.1.4.2.5.1.4.1 - MetaMask Instance Configuration Document [Core]  <!-- UUID: d43ec3dd-96bf-419f-8387-f85615e6bcc5 -->
-
-The documents herein contain the Instance Configuration Document for the MetaMask Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.1.1 - Invocation Status [Core]  <!-- UUID: 650a20a0-362c-431b-bd56-ef13386c3aec -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.1.2 - Parameters [Core]  <!-- UUID: f46ff617-d495-402f-a3dc-f4822a018b19 -->
-
-The documents herein define the parameters of the MetaMask Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.2.1 - Reward Code [Core]  <!-- UUID: c3f4fb9f-9af6-495d-8261-04bd19c8c552 -->
-
-`1005`.
-
-###### A.6.1.1.4.2.5.1.4.1.2.2 - Tracking Methodology [Core]  <!-- UUID: 98906b92-72db-4f7e-ac79-053a92728025 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.1.2.3 - Custom Instance Parameters [Core]  <!-- UUID: fc5ec9c3-fad3-455d-8cb8-8be082ea388e -->
-
-The documents herein define the custom parameters of the MetaMask Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.1.3 - Operational Process Definition [Core]  <!-- UUID: 81e97a1c-9bf1-4038-be0e-4eece0a2f88b -->
-
-The documents herein define the process for the ongoing management of the MetaMask Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.3.1 - Routine Protocol [Core]  <!-- UUID: 02c6ffc8-5fdc-4a1f-8037-a6a1aeb5e51c -->
-
-This document defines the protocol for routine ongoing management of the MetaMask Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.1.3.1.1 - Agent Customizations [Core]  <!-- UUID: e739cfa7-90c6-49f2-9b03-ea4744e7f2e9 -->
-
-The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.1.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 167f2753-e45f-4d55-b182-2c17c4f1e2c5 -->
-
-The documents herein define the protocol for non-routine ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.3.3 - Emergency Protocol [Core]  <!-- UUID: 6c02ae31-2313-46ff-9232-2875186e0255 -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.4 - Data Repository [Core]  <!-- UUID: a4a10d71-42f8-49f3-9eeb-dda2ceb1332a -->
-
-The documents herein contain data relevant to the MetaMask Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 6296fedf-c2f4-4cdc-a16f-a2b0e8bd19bc -->
-
-The Distribution Reward payments for the MetaMask Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.1.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 20376e25-f067-400e-be73-dc2552766c47 -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.1.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: ded05ed5-e470-4cbc-b3f0-c7d8cd928584 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.1.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: aa0ea344-4e89-4b6e-8c32-afc5c19cf8d0 -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.1.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: b537c8e2-92b6-4d2f-88ff-337acb1e8357 -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.2 - InstaDapp Instance Configuration Document [Core]  <!-- UUID: e870392a-2552-41ca-a148-4be47d34bac7 -->
-
-The documents herein contain the Instance Configuration Document for the InstaDapp Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.2.1 - Invocation Status [Core]  <!-- UUID: 2f8dec26-fa98-454d-b035-284359de4fe3 -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.2.2 - Parameters [Core]  <!-- UUID: 58b69a0b-a8f3-40cd-bc36-154aa61d8f0c -->
-
-The documents herein define the parameters of the InstaDapp Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.2.1 - Reward Code [Core]  <!-- UUID: d57c7da4-c5dd-4e11-b5a3-d08aafdaa65f -->
-
-`1006`.
-
-###### A.6.1.1.4.2.5.1.4.2.2.2 - Tracking Methodology [Core]  <!-- UUID: 1dcac5c2-21ec-4714-bf77-f861a851aec4 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.2.2.3 - Custom Instance Parameters [Core]  <!-- UUID: 5c7380f4-bb98-4dcc-81de-0f02d4e71bbc -->
-
-The documents herein define the custom parameters of the InstaDapp Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.2.3 - Operational Process Definition [Core]  <!-- UUID: 64113652-22f2-487b-b170-675ed1e25741 -->
-
-The documents herein define the process for the ongoing management of the InstaDapp Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.3.1 - Routine Protocol [Core]  <!-- UUID: c458078b-ffba-428e-950a-9c20a64967d4 -->
-
-This document defines the protocol for routine ongoing management of the InstaDapp Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.2.3.1.1 - Agent Customizations [Core]  <!-- UUID: ae59d85f-0a27-461d-a2ef-4b10dd597fee -->
-
-The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.2.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 7a34becd-4afd-405c-bfb2-a367568c516f -->
-
-The documents herein define the protocol for non-routine ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.3.3 - Emergency Protocol [Core]  <!-- UUID: 060f50d5-e37f-430a-a103-a06c6b880c63 -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.4 - Data Repository [Core]  <!-- UUID: 0d530623-4cf8-4046-ac19-5a2095a805d2 -->
-
-The documents herein contain data relevant to the InstaDapp Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 38f84680-46ff-400b-baeb-62a0684d2aa7 -->
-
-The Distribution Reward payments for the InstaDapp Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.2.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: a75fa6c5-8d93-43fe-acad-dfb07e226668 -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.2.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 28b69d1f-44d3-4b97-8aff-809513145245 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.2.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 1d995038-ec86-4f39-a02c-21ee651dd3cc -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.2.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 1438c4e7-e15b-443c-b9c6-dcdde63920c6 -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.3 - Gnosis Protocol Instance Configuration Document [Core]  <!-- UUID: 34cde6e0-89a1-44a4-9ce1-58873b83c63b -->
-
-The documents herein contain the Instance Configuration Document for the Gnosis Protocol Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.3.1 - Invocation Status [Core]  <!-- UUID: ec6a6561-a5e3-4ec6-8ecf-b8053c98149b -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.3.2 - Parameters [Core]  <!-- UUID: a8cf666e-2fb6-4830-bc53-5005e0111408 -->
-
-The documents herein define the parameters of the Gnosis Protocol Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.2.1 - Reward Code [Core]  <!-- UUID: 96af997a-cd62-41f4-9e32-c5a9dd243f37 -->
-
-`1050`.
-
-###### A.6.1.1.4.2.5.1.4.3.2.2 - Tracking Methodology [Core]  <!-- UUID: 07ec38da-a0ca-468e-83b7-2059ad5e4016 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.3.2.3 - Custom Instance Parameters [Core]  <!-- UUID: 6fc01270-3033-45b4-8e88-79751b36448c -->
-
-The documents herein define the custom parameters of the Gnosis Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.3.3 - Operational Process Definition [Core]  <!-- UUID: fac720c6-f7d2-410c-80bb-8b68c77cdd7c -->
-
-The documents herein define the process for the ongoing management of the Gnosis Protocol Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.3.1 - Routine Protocol [Core]  <!-- UUID: 34d65ab5-5a03-42a6-848d-ace67c5e9ab0 -->
-
-This document defines the protocol for routine ongoing management of the Gnosis Protocol Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.3.3.1.1 - Agent Customizations [Core]  <!-- UUID: 423d68eb-6fdd-44f4-9bd0-885b44abdd6d -->
-
-The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.3.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 9b770474-14bd-4846-8813-4df2bfa77a8f -->
-
-The documents herein define the protocol for non-routine ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.3.3 - Emergency Protocol [Core]  <!-- UUID: 06e37d7d-f130-4b78-b207-32769d75c9db -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.4 - Data Repository [Core]  <!-- UUID: 1bd8546a-db64-46e5-9271-efc314b0a374 -->
-
-The documents herein contain data relevant to the Gnosis Protocol Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 32c6b23b-8c5f-4798-97e2-84248365365d -->
-
-The Distribution Reward payments for the Gnosis Protocol Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.3.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 3dd71633-a629-47af-b806-f7930f1332da -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.3.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: efbea98b-9063-4706-a467-050eb2594339 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.3.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 985b10b4-837a-48c6-884b-80de88e2462a -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.3.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 802462c0-d9d1-42fa-8729-54135634f7f5 -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.4 - Piku.co Instance Configuration Document [Core]  <!-- UUID: bc145261-ff5d-4937-abbd-0719390ff124 -->
-
-The documents herein contain the Instance Configuration Document for the Piku.co Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.4.1 - Invocation Status [Core]  <!-- UUID: 76e70fba-b3a1-40dc-8625-6ba5c6447444 -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.4.2 - Parameters [Core]  <!-- UUID: 79da10fb-e6c0-491f-8e18-80edc9e642ad -->
-
-The documents herein define the parameters of the Piku.co Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.2.1 - Reward Code [Core]  <!-- UUID: e2a11959-ddcf-4b85-b093-92e2924f2d85 -->
-
-`1010`.
-
-###### A.6.1.1.4.2.5.1.4.4.2.2 - Tracking Methodology [Core]  <!-- UUID: 2785cf23-1be4-4c83-b50e-be57a30c1a79 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.4.2.3 - Custom Instance Parameters [Core]  <!-- UUID: 0f252ad2-ea66-49a4-9ff5-10d9bb222532 -->
-
-The documents herein define the custom parameters of the Piku.co Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.4.3 - Operational Process Definition [Core]  <!-- UUID: 78aaaa71-7843-4910-aefe-6ba166cbbb0d -->
-
-The documents herein define the process for the ongoing management of the Piku.co Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.3.1 - Routine Protocol [Core]  <!-- UUID: a08670ae-0bc5-4424-9b65-38db64441e8d -->
-
-This document defines the protocol for routine ongoing management of the [Piku.co](http://Piku.co) Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.4.3.1.1 - Agent Customizations [Core]  <!-- UUID: af262fdb-d5ac-4a53-9ca5-47e0448f7ff4 -->
-
-The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.4.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 4eee5be9-976e-4899-8444-a73c41a952e7 -->
-
-The documents herein define the protocol for non-routine ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.3.3 - Emergency Protocol [Core]  <!-- UUID: 316c7704-f588-430a-bc71-6a0730810e54 -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.4 - Data Repository [Core]  <!-- UUID: 07bcf5db-08bd-4091-9416-38e2561e992b -->
-
-The documents herein contain data relevant to the Piku.co Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: a1f69b33-8bd2-4c68-b4d5-6b8d34ed763e -->
-
-The Distribution Reward payments for the Piku.co Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.4.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: e05bf544-6a9c-42f5-9135-01a41887a75f -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.4.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 55ab7dfa-57e5-49d2-9dc3-05b0bfe14d04 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.4.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: e0517981-c05e-4f31-b8e0-51a690853132 -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.4.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 49aa9d18-aa7e-464d-a965-f56fd014c02f -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
 ###### A.6.1.1.4.2.5.2 - Integration Boost Primitive [Core]  <!-- UUID: 460cd7ec-5947-4f16-bc6e-de5db7c7a139 -->
 
 The documents herein contain all data and specifications for Skybase's Instances of the Integration Boost Primitive. See [A.2.2.9.2 - Integration Boost Primitive](73577399-62e4-4a83-ae11-64ef7e7b7f20).
@@ -31926,14 +31881,6 @@ This document contains a Directory of all Instances of the Integration Boost Pri
 
 This document contains a Directory of all prospective Instances of the Integration Boost Primitive whose Invocation is currently in progress. Invocations that are completed successfully are moved to [A.6.1.1.4.2.5.2.1.2 - Active Instances Directory](5c4c9ad3-b437-463c-8a2d-c87be9da1a0b), whereas failed Invocations are Archived in [A.6.1.1.4.2.5.2.1.5 - Hub Data Repository](eea53dfc-ac8a-456b-8775-c9a80052670b).
 
-###### A.6.1.1.4.2.5.2.1.4.1 - Compound [Core]  <!-- UUID: a0d67712-7f2e-4b40-9b07-d3e8173dbb9b -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-
-Instance Configuration Document Location: [A.6.1.1.4.2.5.2.4.1 - Compound Instance Configuration Document](0f02f958-70e7-477c-9ad4-386ad01cb2f4).
-
 ###### A.6.1.1.4.2.5.2.1.5 - Hub Data Repository [Core]  <!-- UUID: eea53dfc-ac8a-456b-8775-c9a80052670b -->
 
 The documents herein contain the Data Repository for the Primitive Hub Document.
@@ -31945,6 +31892,87 @@ The subtrees for archived Invocations and Instances of the Integration Boost Pri
 ###### A.6.1.1.4.2.5.2.1.5.1.1 - Failed Invocations [Core]  <!-- UUID: df61a722-0030-4edd-9bec-5be8af796083 -->
 
 The subtrees for failed Invocations of the Integration Boost Primitive are stored here.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1 - Compound Instance Configuration Document [Core]  <!-- UUID: 0f02f958-70e7-477c-9ad4-386ad01cb2f4 -->
+
+The documents herein contain the Instance Configuration Document for the Compound Integration Boost Primitive Instance.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1 - Parameters [Core]  <!-- UUID: 8976aeab-15f0-44a3-8e94-145cc998be81 -->
+
+The documents herein define the parameters of the Compound Instance of the Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.1 - Integration Partner Name [Core]  <!-- UUID: 31dc4b4c-075d-49ce-bb6a-dfccc5a4fceb -->
+
+The partner for the Compound Integration Boost is Compound.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.2 - Integration Partner Reward Address [Core]  <!-- UUID: 8fa189a2-6b3f-4af7-9cb5-c24353732ebc -->
+
+The reward address for the Compound Integration Boost is `0xD66241b84dC4d6ccD4aA072A9da22b4B218FC1b0` on Base.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.3 - Integration Partner Chain [Core]  <!-- UUID: 4251b3fc-52fa-4c98-9c27-e596406efdfd -->
+
+The Compound Integration Boost is on Base blockchain.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.4 - Integration Boost Cadence [Core]  <!-- UUID: 779345d7-e6fe-4363-afde-0b42384294be -->
+
+The payment cadence for the Compound Integration Boost is weekly.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.5 - Integration Boost Data Submission Format [Core]  <!-- UUID: 1174bee1-fca4-403e-bfee-36704e00b3c2 -->
+
+The Data Submission Responsible Actor calculates the net deposits based on on-chain events and makes the data available through an API endpoint located at [https://info-sky.blockanalitica.com/api/v1/incentivized-pools/](https://info-sky.blockanalitica.com/api/v1/incentivized-pools/).
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.6 - Integration Boost Data Submission Responsible Actor [Core]  <!-- UUID: 45a70053-e0a3-4188-a40b-f6b64ffde9e6 -->
+
+The Data Submission Responsible Actor is The Data Submission Responsible Actor is.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.7 - Integration Boost Savings Rate Adjustment Strategy [Core]  <!-- UUID: 7f1d30e9-7eaf-45e1-89a5-603f239a11ff -->
+
+The Integration Boost is calculated based on per block values for USDS in Compound and the Sky Savings Rate.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.8 - Custom Instance Parameters [Core]  <!-- UUID: 8b64b909-3db0-4c6e-afea-f822433509a7 -->
+
+The documents herein define the custom parameters of the Compound Instance of the Integration Boost Primitive, if any.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2 - Operational Process Definition [Core]  <!-- UUID: d6e0908f-7b85-4a0f-acac-233489f70164 -->
+
+The documents herein define the process for the ongoing management of the Compound Instance of the Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.1 - Routine Protocol [Core]  <!-- UUID: 9ad35e12-7bd0-46c8-a753-4a341ab880a2 -->
+
+This document defines the protocol for routine ongoing management of the Compound Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.1.1 - Agent Customizations [Core]  <!-- UUID: f1e42734-b704-4067-bedb-684bca8a1773 -->
+
+The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 3aab09cc-2cdb-4afa-82db-230aae80437d -->
+
+The documents herein define the protocol for non-routine ongoing management of the Compound Instance of this Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.3 - Emergency Protocol [Core]  <!-- UUID: 22f14eff-37fd-4bc0-92c5-6d079ee8724b -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Compound Instance of this Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.3 - Data Repository [Core]  <!-- UUID: ab31a239-9f46-491f-ab8c-b1954bbdb20f -->
+
+The documents herein contain data relevant to the Compound Instance of the Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.3.1 - Integration Boost Payments [Active Data Controller]  <!-- UUID: 55b46793-6543-4002-a1d7-9cc33ef46ab6 -->
+
+The Integration Boost payments for the Compound Instance of the Integration Boost Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.3.1.0.6.1 - List Of Integration Boost Payments [Active Data]  <!-- UUID: afe3fba8-14b9-47b7-bd71-20be58c47f29 -->
+
+The Integration Boost Payments are:
 
 ###### A.6.1.1.4.2.5.2.1.5.1.2 - Suspended Instances [Core]  <!-- UUID: 24c1bfcf-3525-4ba8-86d8-266435c603f0 -->
 
@@ -32204,91 +32232,6 @@ The Instances of the Integration Boost Primitive with `Completed` Status are con
 ###### A.6.1.1.4.2.5.2.4 - In Progress Invocations [Core]  <!-- UUID: 77018376-b8b2-4a4f-b9c9-e3fc6838be62 -->
 
 The in progress Invocations of the Integration Boost Primitive are contained herein. Once an Invocation is successfully completed, its subtree will be moved to [A.6.1.1.4.2.5.2.2 - Active Instances](29a952d3-7b87-4aa1-b30f-aed5ed3ff3bd).
-
-###### A.6.1.1.4.2.5.2.4.1 - Compound Instance Configuration Document [Core]  <!-- UUID: 0f02f958-70e7-477c-9ad4-386ad01cb2f4 -->
-
-The documents herein contain the Instance Configuration Document for the Compound Integration Boost Primitive Instance.
-
-###### A.6.1.1.4.2.5.2.4.1.1 - Invocation Status [Core]  <!-- UUID: 12313a2b-f15e-47ef-84c1-a170dcb777db -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.2.4.1.2 - Parameters [Core]  <!-- UUID: 8976aeab-15f0-44a3-8e94-145cc998be81 -->
-
-The documents herein define the parameters of the Compound Instance of the Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.2.1 - Integration Partner Name [Core]  <!-- UUID: 31dc4b4c-075d-49ce-bb6a-dfccc5a4fceb -->
-
-The partner for the Compound Integration Boost is Compound.
-
-###### A.6.1.1.4.2.5.2.4.1.2.2 - Integration Partner Reward Address [Core]  <!-- UUID: 8fa189a2-6b3f-4af7-9cb5-c24353732ebc -->
-
-The reward address for the Compound Integration Boost is `0xD66241b84dC4d6ccD4aA072A9da22b4B218FC1b0` on Base.
-
-###### A.6.1.1.4.2.5.2.4.1.2.3 - Integration Partner Chain [Core]  <!-- UUID: 4251b3fc-52fa-4c98-9c27-e596406efdfd -->
-
-The Compound Integration Boost is on Base blockchain.
-
-###### A.6.1.1.4.2.5.2.4.1.2.4 - Integration Boost Cadence [Core]  <!-- UUID: 779345d7-e6fe-4363-afde-0b42384294be -->
-
-The payment cadence for the Compound Integration Boost is weekly.
-
-###### A.6.1.1.4.2.5.2.4.1.2.5 - Integration Boost Data Submission Format [Core]  <!-- UUID: 1174bee1-fca4-403e-bfee-36704e00b3c2 -->
-
-The Data Submission Responsible Actor calculates the net deposits based on on-chain events and makes the data available through an API endpoint located at [https://info-sky.blockanalitica.com/api/v1/incentivized-pools/](https://info-sky.blockanalitica.com/api/v1/incentivized-pools/).
-
-###### A.6.1.1.4.2.5.2.4.1.2.6 - Integration Boost Data Submission Responsible Actor [Core]  <!-- UUID: 45a70053-e0a3-4188-a40b-f6b64ffde9e6 -->
-
-The Data Submission Responsible Actor is The Data Submission Responsible Actor is.
-
-###### A.6.1.1.4.2.5.2.4.1.2.7 - Integration Boost Savings Rate Adjustment Strategy [Core]  <!-- UUID: 7f1d30e9-7eaf-45e1-89a5-603f239a11ff -->
-
-The Integration Boost is calculated based on per block values for USDS in Compound and the Sky Savings Rate.
-
-###### A.6.1.1.4.2.5.2.4.1.2.8 - Custom Instance Parameters [Core]  <!-- UUID: 8b64b909-3db0-4c6e-afea-f822433509a7 -->
-
-The documents herein define the custom parameters of the Compound Instance of the Integration Boost Primitive, if any.
-
-###### A.6.1.1.4.2.5.2.4.1.3 - Operational Process Definition [Core]  <!-- UUID: d6e0908f-7b85-4a0f-acac-233489f70164 -->
-
-The documents herein define the process for the ongoing management of the Compound Instance of the Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.3.1 - Routine Protocol [Core]  <!-- UUID: 9ad35e12-7bd0-46c8-a753-4a341ab880a2 -->
-
-This document defines the protocol for routine ongoing management of the Compound Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.2.4.1.3.1.1 - Agent Customizations [Core]  <!-- UUID: f1e42734-b704-4067-bedb-684bca8a1773 -->
-
-The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.2.4.1.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 3aab09cc-2cdb-4afa-82db-230aae80437d -->
-
-The documents herein define the protocol for non-routine ongoing management of the Compound Instance of this Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.3.3 - Emergency Protocol [Core]  <!-- UUID: 22f14eff-37fd-4bc0-92c5-6d079ee8724b -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the Compound Instance of this Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.4 - Data Repository [Core]  <!-- UUID: ab31a239-9f46-491f-ab8c-b1954bbdb20f -->
-
-The documents herein contain data relevant to the Compound Instance of the Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.4.1 - Integration Boost Payments [Active Data Controller]  <!-- UUID: 55b46793-6543-4002-a1d7-9cc33ef46ab6 -->
-
-The Integration Boost payments for the Compound Instance of the Integration Boost Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.2.4.1.4.1.0.6.1 - List Of Integration Boost Payments [Active Data]  <!-- UUID: afe3fba8-14b9-47b7-bd71-20be58c47f29 -->
-
-The Integration Boost Payments are:
 
 ###### A.6.1.1.4.2.5.3 - Pioneer Chain Primitive [Core]  <!-- UUID: d096b01c-84a2-44a5-9af6-8888a825e0d4 -->
 
@@ -33841,27 +33784,27 @@ The documents herein contain addresses for the ALM Contracts for the Obex Liquid
 
 The documents herein contain the ALM Contract Addresses for the Obex Liquidity Layer on the Ethereum Mainnet.
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.2 - ALM Controller Contract [Core]  <!-- UUID: cdb42b2b-e506-4e5e-a088-651b10880cde -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.1 - ALM Controller Contract [Core]  <!-- UUID: cdb42b2b-e506-4e5e-a088-651b10880cde -->
 
 The address of the ALM_CONTROLLER (MainnetController) contract is: `0xF2bB664f16E2df4b0c71F9d2cFc386504E795b7A`
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.3 - ALM Controller Contract Version [Core]  <!-- UUID: 4f345770-ead0-41ce-a821-96ab1291d033 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.2 - ALM Controller Contract Version [Core]  <!-- UUID: 4f345770-ead0-41ce-a821-96ab1291d033 -->
 
 The ALM_CONTROLLER contract version is: V.1.6.0
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.4 - ALM Freezer Multisig Address [Core]  <!-- UUID: 855a0165-ff72-4d0f-bddf-62bae68be333 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.3 - ALM Freezer Multisig Address [Core]  <!-- UUID: 855a0165-ff72-4d0f-bddf-62bae68be333 -->
 
 The address of the Multisig that has the Freezer Role is specified in [A.6.1.1.5.2.6.1.2.1.2.2.3 - Freezer Multisig](49e6c234-7102-43e0-80a6-fb14e259e1f7).
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.5 - ALM Relayer Multisig Addresses [Core]  <!-- UUID: 86586cb8-ccbb-4ab7-8244-add51cca65fe -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.4 - ALM Relayer Multisig Addresses [Core]  <!-- UUID: 86586cb8-ccbb-4ab7-8244-add51cca65fe -->
 
 The addresses of the Multisigs that have the Relayer Role are specified in [A.6.1.1.5.2.6.1.2.1.2.2.1 - Prime Relayer Multisig](3b53c3b4-1d13-4197-8078-54523949784f) and [A.6.1.1.5.2.6.1.2.1.2.2.2 - Core Operator Relayer Multisig](b32dec2f-51e1-44b0-a81b-679b648ed659).
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.6 - ALM Proxy Contract [Core]  <!-- UUID: 53aa9c70-f2c8-4c0b-a30c-9c541d7dbbd4 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.5 - ALM Proxy Contract [Core]  <!-- UUID: 53aa9c70-f2c8-4c0b-a30c-9c541d7dbbd4 -->
 
 The address of the ALM_PROXY contract is: `0xb6dD7ae22C9922AFEe0642f9Ac13e58633f715A2`
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.7 - ALM Rate Limits Contract [Core]  <!-- UUID: 837cd549-5b8f-4d00-974b-f53af0f53f82 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.6 - ALM Rate Limits Contract [Core]  <!-- UUID: 837cd549-5b8f-4d00-974b-f53af0f53f82 -->
 
 The address of the ALM_RATE_LIMITS contract is: `0x81f8f5306cF80655Edff78f89860a8D89118E150`
 
@@ -33887,72 +33830,45 @@ The buffer amount below the maximum debt ceiling is (`DEBT_CEILING_BUFFER`):
 
 ###### A.6.1.1.5.2.6.1.2.1.1.3 - Rate Limits [Core]  <!-- UUID: 3dea2074-9594-44af-80b9-f67d831bde1a -->
 
-The documents herein list the Rate Limits for the Obex Liquidity Layer on each blockchain.
+The documents herein list the controller-wide Rate Limit IDs and Rate Limits for the Obex Liquidity Layer on each blockchain.
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1 - Ethereum Mainnet [Core]  <!-- UUID: cecaa353-2826-4e19-a641-ee24989d42b6 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.1 - Monolithic ALM Rate Limit IDs [Core]  <!-- UUID: 774b0625-58b2-41e1-b8da-a958b7f831e6 -->
 
-The documents herein list the current `RateLimits` for the Obex Liquidity Layer on Ethereum Mainnet.
+The documents herein list the controller-wide Rate Limit IDs for the monolithic ALM Controller of the Obex Liquidity Layer on each blockchain. Instance-specific Rate Limit IDs are specified in each Instance Configuration Document.
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1 - Ethereum Mainnet USDS [Core]  <!-- UUID: a97961ff-de69-4a13-b2a4-830a2458e3b9 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.1.1 - Ethereum Mainnet [Core]  <!-- UUID: 80ee730f-666e-4f0c-89e7-4fdf516bf3cb -->
 
-The maximum mint, burn and swap for USDS on Ethereum Mainnet are located herein
+The documents herein list the controller-wide Rate Limit IDs for the monolithic ALM Controller of the Obex Liquidity Layer on Ethereum Mainnet.
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.1 - USDS Mint Maximum [Core]  <!-- UUID: 1b4f0be7-31d8-4217-9961-08789613fbb1 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.1 - USDS Mint Rate Limit ID [Core]  <!-- UUID: 5b8e2b32-5cc8-4c30-9da3-0847aa853fd0 -->
+
+The `LIMIT_USDS_MINT` Rate Limit ID is: `0xcb0537d5e5dba65a8edbac12555995860e5b8e1b70996011edb1ca8173e56d3c`.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.2 - USDS For USDC Swap Rate Limit ID [Core]  <!-- UUID: 982631a3-5850-4f0d-b113-1ad39428a400 -->
+
+The `LIMIT_USDS_TO_USDC` Rate Limit ID is: `0x00d4cb8ac2838f11d95b0136a919a13b994f920024aba35eee16dc433c65851c`.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.2 - Monolithic ALM Rate Limits [Core]  <!-- UUID: bd5a3d50-a41b-49ef-8ae3-815e86c42b94 -->
+
+The documents herein list the controller-wide Rate Limits for the monolithic ALM Controller of the Obex Liquidity Layer on each blockchain. Instance-specific Rate Limits are specified in each Instance Configuration Document.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.2.1 - Ethereum Mainnet [Core]  <!-- UUID: cecaa353-2826-4e19-a641-ee24989d42b6 -->
+
+The documents herein list the current controller-wide Rate Limits for the monolithic ALM Controller of the Obex Liquidity Layer on Ethereum Mainnet.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.2.1.1 - USDS Mint Maximum [Core]  <!-- UUID: 1b4f0be7-31d8-4217-9961-08789613fbb1 -->
 
 The maximum amount of USDS that can be minted within the Obex Liquidity Layer (`LIMIT_USDS_MINT`) is specified in the document herein.
 
 - `maxAmount`: 100,000,000 USDS
 - `slope`: 50,000,000 USDS per day
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.2 - USDS Burn Maximum [Core]  <!-- UUID: 312ab6a0-55b8-4974-b918-bbd0f69085b3 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.2.1.2 - USDS For USDC Swap Maximum [Core]  <!-- UUID: 1bae9188-f480-49d7-91c5-c3f271260e60 -->
 
-The maximum amount of USDS that can be burned within the Obex Liquidity Layer (`LIMIT_USDS_BURN`) is specified in the document herein.
+The maximum amount that can be swapped from USDS to USDC by the Obex Liquidity Layer in the Mainnet PSM (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.3 - USDS For USDC Swap Maximum [Core]  <!-- UUID: 1bae9188-f480-49d7-91c5-c3f271260e60 -->
-
-The maximum amount of USDS that can be swapped for USDC by the Obex Liquidity Layer in the Mainnet PSM (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
-
-- `maxAmount`: 100,000,000 USDS
-- `slope`: 50,000,000 USDS per day
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.2 - Ethereum Mainnet sUSDS [Core]  <!-- UUID: d6cbd2a4-e0cb-4339-8354-5c11f6a72c93 -->
-
-The maximum deposit and withdraw amounts for sUSDS on Ethereum Mainnet are located herein.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.2.1 - Ethereum Mainnet sUSDS Deposit Maximum [Core]  <!-- UUID: a5d4f47c-615d-4bc7-bd7d-7cf694b7b02c -->
-
-The maximum amount of sUSDS that can be deposited (`LIMIT_4626_DEPOSIT`) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.2.2 - Ethereum Mainnet sUSDS Withdrawal Maximum [Core]  <!-- UUID: 40959dc7-e554-4611-b615-25d3ff557bdf -->
-
-The maximum amount of sUSDS that can be withdrawn (`LIMIT_4626_WITHDRAW`) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.3 - Ethereum Mainnet USDC ALM Proxy [Core]  <!-- UUID: 8505febf-f853-4de9-89dc-d483d5439cbc -->
-
-The maximum amount that can be transferred and sent to the Ethereum Mainnet ALM Proxy for USDC are located herein.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.3.1 - USDC ALM Proxy Maximum [Core]  <!-- UUID: 212d5d8b-7d1c-4e25-864b-f9e072d9d345 -->
-
-The maximum amount of USDC that can be sent to the Ethereum Mainnet ALM Proxy (`LIMIT_USDC_TO_DOMAIN`, hashed with Ethereum domain) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.3.1.1 - Maximum USDC Bridged To Ethereum Mainnet Via Circle CCTP [Core]  <!-- UUID: 17827367-6342-4e4e-bc1f-652c0f5b079e -->
-
-The maximum amount of USDC that can be bridged to Ethereum Mainnet ALM Proxy using the Circle Cross-Chain Transfer Protocol (`LIMIT_USDC_TO_CCTP_ETH`) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
+- `maxAmount`: 100,000,000 USDC
+- `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.5.2.6.1.2.1.1.4 - On-chain Parameters [Core]  <!-- UUID: 97d35c04-2b5b-430d-b297-b2b4703d71c0 -->
 
@@ -33972,7 +33888,7 @@ The documents herein describe the specific governance processes for the Obex Liq
 
 ###### A.6.1.1.5.2.6.1.2.1.2.1 - Invoking New Instances [Core]  <!-- UUID: f6be405d-fae7-474e-882d-5c98985324b6 -->
 
-The governance process to invoke a new Instance of the Allocation System Primitive follows the Root Edit process see Operational Process Definition.
+The governance process to invoke a new Instance of the Allocation System Primitive follows the Root Edit process see [A.6.1.1.5.2.2.2.2.1.2 - Operational Process Definition](ef3c8fc4-d958-492b-bee6-d96b5f972720).
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2 - Multisigs [Core]  <!-- UUID: 7b3aa284-2872-4ffe-9938-2bbfa7d4525d -->
 
@@ -33980,7 +33896,7 @@ The documents herein define multisigs that have privileged access to manage the 
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1 - Prime Relayer Multisig [Core]  <!-- UUID: 3b53c3b4-1d13-4197-8078-54523949784f -->
 
-The Prime Relayer Multisig has the `RELAYER_ROLE` as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Obex.
+The Prime Relayer Multisig has the `RELAYER` role as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Obex.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1.1 - Address [Core]  <!-- UUID: 5d2d1cef-96c5-4881-a7b7-d70e75541fac -->
 
@@ -33996,7 +33912,7 @@ The signers of the Prime Relayer Multisig are seven (7) addresses controlled by 
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1.4 - Usage Standards [Core]  <!-- UUID: c96f7c83-92e7-4874-9c03-4a450cc904ff -->
 
-The signers of the Prime Relayer Multisig must use the Multisig to exercise the `RELAYER_ROLE` in accordance with the instructions specified in the Obex Artifact.
+The signers of the Prime Relayer Multisig must use the Multisig to exercise the `RELAYER` role in accordance with the instructions specified in the Obex Artifact.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1.5 - Modification [Core]  <!-- UUID: 3212cf2f-ec75-4418-9fe2-f4b751bd19d8 -->
 
@@ -34004,7 +33920,7 @@ Obex can change the signers of the Prime Relayer Multisig at any time, so long a
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2 - Core Operator Relayer Multisig [Core]  <!-- UUID: b32dec2f-51e1-44b0-a81b-679b648ed659 -->
 
-The Core Operator Relayer Multisig has the `RELAYER_ROLE` as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Operational GovOps Soter Labs.
+The Core Operator Relayer Multisig has the `RELAYER` role as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Operational GovOps Soter Labs.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2.1 - Address [Core]  <!-- UUID: 17c29741-7ed5-4a6e-96ff-55514df2a8f5 -->
 
@@ -34020,7 +33936,7 @@ The signers of the Core Operator Relayer Multisig are three (3) addresses contro
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2.4 - Usage Standards [Core]  <!-- UUID: 476f94f2-3e35-4d99-9664-c91984104b6b -->
 
-The signers of the Core Operator Relayer Multisig must use the Multisig to exercise the `RELAYER_ROLE` in accordance with the instructions specified in the Obex Artifact.
+The signers of the Core Operator Relayer Multisig must use the Multisig to exercise the `RELAYER` role in accordance with the instructions specified in the Obex Artifact.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2.5 - Modification [Core]  <!-- UUID: a342e39a-ba3e-4871-ad17-17ce3323e6f2 -->
 
@@ -34028,7 +33944,7 @@ Operational GovOps Soter Labs can change the signers of the Core Operator Relaye
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.3 - Freezer Multisig [Core]  <!-- UUID: 49e6c234-7102-43e0-80a6-fb14e259e1f7 -->
 
-The Freezer Multisig has the `FREEZER_ROLE` as defined in [A.6.1.1.5.2.6.1.2.2.1.1.4 - Freezer Role](afcfa58a-fc3d-4f5d-9bc8-bf40e7fa3ec7).
+The Freezer Multisig has the `FREEZER` role as defined in [A.6.1.1.5.2.6.1.2.2.1.1.4 - Freezer Role](afcfa58a-fc3d-4f5d-9bc8-bf40e7fa3ec7).
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.3.1 - Address [Core]  <!-- UUID: 6624912c-1cf6-443c-925f-ba1451a1644f -->
 
@@ -34078,7 +33994,7 @@ The documents herein define the protocol for routine ongoing management of the O
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1 - Role Hierarchy And Permissions [Core]  <!-- UUID: 4eb0b4dc-9ffe-4201-b0cf-31e1cde8fcdb -->
 
-The documents herein defines roles (Admin, Relayer, ALM Controller and Freezer) and their responsibilities/permissions for managing the Obex Liquidity Layer.
+The documents herein define roles (Admin, Relayer, ALM Controller and Freezer) and their responsibilities/permissions for managing the Obex Liquidity Layer.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.1 - Default Admin Role [Core]  <!-- UUID: d0dfc54e-e06e-434b-9194-9b1ad5b6be8a -->
 
@@ -34092,15 +34008,15 @@ constructor(address admin_) {
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role [Core]  <!-- UUID: 0a8458ff-499e-4ac6-85a3-6ce200df18ae -->
 
-The `RELAYER_ROLE` is the address for the Obex Liquidity Layer ALM Planner off-chain system that calls functions on `Controller` contracts to perform actions on behalf of the `ALMProxy` contract. The Relayer Role may be granted to an address by any address holding the `DEFAULT_ADMIN_ROLE`. The Relayer Role may be removed from an address by any address holding the `DEFAULT_ADMIN_ROLE` or the `FREEZER_ROLE`.
+The `RELAYER` role is the address for the Obex Liquidity Layer ALM Planner off-chain system that calls functions on `Controller` contracts to perform actions on behalf of the `ALMProxy` contract. The Relayer Role may be granted to an address by any address holding the `DEFAULT_ADMIN_ROLE`. The Relayer Role may be removed from an address by any address holding the `DEFAULT_ADMIN_ROLE` or the `FREEZER` role.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.3 - ALM Controller Role [Core]  <!-- UUID: 9a8f34e4-1e38-48da-8fc7-e97d8b6dc64f -->
 
-The `ALM_CONTROLLER_ROLE` is the address of the role that can call the `call` functions on the `ALMProxy` contract and update `RateLimits` contract. It includes the `MainnetController` and `ForeignController` contracts. ALM Controller contracts are accessed and modified via the Relayer Role.
+The `CONTROLLER` role in the `ALMProxy` and `RateLimits` contracts is held by the Obex `MainnetController` contract. Within `ALMProxy`, the `MainnetController` contract is permitted to call the `doCall`, `doCallWithValue` and `doDelegateCall` functions. Within `RateLimits`, the `MainnetController` contract is permitted to call the `triggerRateLimitDecrease` and `triggerRateLimitIncrease` functions.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.4 - Freezer Role [Core]  <!-- UUID: afcfa58a-fc3d-4f5d-9bc8-bf40e7fa3ec7 -->
 
-The `FREEZER_ROLE` is the address of the emergency role that can remove a compromised Relayer.
+The `FREEZER` role is the address of the emergency role that can remove a compromised Relayer.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2 - Controller Functions [Core]  <!-- UUID: b64040c5-b290-478a-b69f-08cd8b5e7003 -->
 
@@ -34239,7 +34155,7 @@ function transferAsset(address asset, address destination, uint256 amount) exter
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.3 - ERC-4626 Functions [Core]  <!-- UUID: 08d30ec2-c343-4176-aded-dce33e76d69c -->
 
-The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-4626-compliant tokenized vaults. ERC-4626 is a standard interface for vaults representing shares of an underlying ERC-20 token. Obex Liquidity Layer can integrate with various ERC-4626 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and rate limits), refer to the relevant ERC-4626 Instance Configuration Document.
+The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-4626-compliant tokenized vaults. ERC-4626 is a standard interface for vaults representing shares of an underlying ERC-20 token. Obex Liquidity Layer can integrate with various ERC-4626 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and Rate Limits), refer to the relevant ERC-4626 Instance Configuration Document.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.3.1 - Deposit To ERC-4626 Vault [Core]  <!-- UUID: bab638ed-79fb-4163-aeb2-c569fc79c8e1 -->
 
@@ -34247,10 +34163,10 @@ The documents herein define the steps for a relayer to deposit assets from the A
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.3.1.1 - depositERC4626 Function [Core]  <!-- UUID: 58edaa80-7dc0-4591-93fb-3552a2bb6a0b -->
 
-Only an operator with the relayer role can deposit assets into an ERC-4626 vault. To do so, they must call the `depositERC4626` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The rate limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
+Only an operator with the relayer role can deposit assets into an ERC-4626 vault. To do so, they must call the `depositERC4626` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the deposit amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the deposit amount is within the allowed Rate Limit for the specified vault.
 - The contract will approve the vault to spend the underlying asset from the ALM Proxy. The approval and deposit are both performed from the ALM Proxy address.
 - The contract will deposit the specified amount into the vault, and the ALM Proxy will receive the corresponding number of vault shares.
 
@@ -34289,7 +34205,7 @@ Only an operator with the relayer role can redeem vault shares for the underlyin
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
 - The contract will redeem the specified number of shares from the vault, sending the resulting assets to the ALM Proxy.
-- After redemption, the contract will update the withdrawal rate limit based on the amount of assets received.
+- After redemption, the contract will update the withdrawal Rate Limit based on the amount of assets received.
 
 The function signature is as follows:
 
@@ -34299,7 +34215,7 @@ function redeemERC4626(address token, uint256 shares) external returns (uint256 
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.4 - ERC-7540 Functions [Core]  <!-- UUID: e1a57a43-7bac-4f32-b4cc-4de7c050a89b -->
 
-The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-7540-compliant tokenized vaults. ERC-7540 is a standard interface for vaults representing and managing multiple underlying assets within a single vault. Obex Liquidity Layer can integrate with various ERC-7540 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and rate limits), refer to the relevant ERC-7540 Instance Configuration Document.
+The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-7540-compliant tokenized vaults. ERC-7540 is a standard interface for vaults representing and managing multiple underlying assets within a single vault. Obex Liquidity Layer can integrate with various ERC-7540 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and Rate Limits), refer to the relevant ERC-7540 Instance Configuration Document.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.4.1 - Deposit To ERC-7540 Vault [Core]  <!-- UUID: 63200ccb-fb66-4ce8-a9b9-d056f72ec60b -->
 
@@ -34310,7 +34226,7 @@ The documents herein define the steps for a relayer to request and claim deposit
 Only an operator with the relayer role can request a deposit into an ERC-7540 vault. To do so, they must call the `requestDepositERC7540` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the deposit amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the deposit amount is within the allowed Rate Limit for the specified vault.
 - The contract will approve the vault to spend the underlying asset from the ALM Proxy. The approval and deposit are both performed from the ALM Proxy address.
 - The contract will submit a deposit request to the vault. Shares will not be received immediately; they must be claimed in a separate step after the vault processes the deposit.
 
@@ -34340,10 +34256,10 @@ The documents herein define the steps for a relayer to request and redeem vault 
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.4.2.1 - requestRedeemERC7540 Function [Core]  <!-- UUID: bd723808-6f03-41ed-9b19-72672d38dc36 -->
 
-Only an operator with the relayer role can request the redemption of shares from an ERC-7540 vault. To do so, they must call the `requestRedeemERC7540` function on the Controller contract on mainnet, providing the vault token address and the number of shares to redeem. The rate limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
+Only an operator with the relayer role can request the redemption of shares from an ERC-7540 vault. To do so, they must call the `requestRedeemERC7540` function on the Controller contract on mainnet, providing the vault token address and the number of shares to redeem. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the redemption amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the redemption amount is within the allowed Rate Limit for the specified vault.
 - The contract will submit a redemption request to the vault. Assets will not be received immediately; they must be claimed in a separate step after the vault processes the redemption.
 
 The function signature is as follows:
@@ -34376,11 +34292,11 @@ The documents herein define a series of operations for an operator to `swap` USD
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.5.1.1 - swapUSDSToDAI Function [Core]  <!-- UUID: ed445f2b-9211-46fe-b79a-6e70cac7fec7 -->
 
-Only an operator with the relayer role can swap USDS to Dai. To do so, they must call the `swapUSDSToDAI` function on the Controller contract on mainnet, providing the usdsAmount. The operation will only succeed if the Proxy holds enough USDS for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap USDS to Dai. To do so, they must call the `swapUSDSToDAI` function on the Controller contract on mainnet, providing the `usdsAmount`. The operation will only succeed if the Proxy holds enough USDS for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will approve the DaiUsds migrator to spend the specified USDS amount from the Proxy.
-- The contract will swap USDS to Dai at a 1:1 ratio by calling the `usdsToDai` function on the migrator, sending the resulting DAI to the proxy.
+- The contract will approve the `DaiUsds` migrator to spend the specified USDS amount from the Proxy.
+- The contract will swap USDS to Dai at a 1:1 ratio by calling the `usdsToDai` function on the migrator, sending the resulting Dai to the proxy.
 
 The function signature is as follows:
 
@@ -34394,10 +34310,10 @@ The documents herein define a series of operations for an operator to `swap` Dai
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.5.2.1 - swapDAIToUSDS Function [Core]  <!-- UUID: 3941f682-b9ae-483e-93a5-4c756388434e -->
 
-Only an operator with the relayer role can swap Dai to USDS. To do so, they must call the `swapDAIToUSDS` function on the Controller contract on mainnet, providing the daiAmount. The operation will only succeed if the Proxy holds enough Dai for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap Dai to USDS. To do so, they must call the `swapDAIToUSDS` function on the Controller contract on mainnet, providing the `daiAmount`. The operation will only succeed if the Proxy holds enough Dai for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will approve the DaiUsds migrator to spend the specified Dai amount from the Proxy.
+- The contract will approve the `DaiUsds` migrator to spend the specified Dai amount from the Proxy.
 - The contract will swap Dai to USDS at a 1:1 ratio by calling the `daiToUsds` function on the migrator, sending the resulting USDS to the proxy.
 
 The function signature is as follows:
@@ -34416,15 +34332,15 @@ The documents herein define a series of operations for an operator to `swap` USD
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.6.1.1 - swapUSDSToUSDC Function [Core]  <!-- UUID: 0ec7c5be-32a2-4d3b-b856-71face6612a9 -->
 
-Only an operator with the relayer role can swap USDS to USDC via the PSM. To do so, they must call the `swapUSDSToUSDC` function on the Controller contract on mainnet, providing the usdcAmount (denominated in 1e6 precision to match PSM USDC handling). The operation will only succeed if the ALM Proxy holds at least the equivalent amount of USDS for the swap; otherwise, the transaction will revert. The rate limit configuration serves as whitelisting for swaps. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap USDS to USDC via the PSM. To do so, they must call the `swapUSDSToUSDC` function on the Controller contract on mainnet, providing the `usdcAmount` (denominated in 1e6 precision to match PSM USDC handling). The operation will only succeed if the ALM Proxy holds at least the equivalent amount of USDS for the swap; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for swaps. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the swap amount is within the allowed rate limit (LIMIT_USDS_TO_USDC) for the PSM.
-- The contract will convert the USDC amount to an 18-decimal format using psmTo18ConversionFactor.
-- The contract will approve the daiUsds contract to spend the converted amount from the ALM Proxy.
-- The contract will swap USDS to Dai at a 1:1 ratio via daiUsds, sending Dai to the proxy.
+- The contract will ensure the swap amount is within the allowed Rate Limit (`LIMIT_USDS_TO_USDC`) for the PSM.
+- The contract will convert the USDC amount to an 18-decimal format using `psmTo18ConversionFactor`.
+- The contract will approve the `DaiUsds` migrator to spend the converted amount from the ALM Proxy.
+- The contract will swap USDS to Dai at a 1:1 ratio via the `DaiUsds` migrator, sending Dai to the proxy.
 - The contract will approve the PSM to spend the Dai.
-- The contract will swap Dai to USDC at a 1:1 ratio with no fee via psm.buyGemNoFee, sending USDC to the proxy.
+- The contract will swap Dai to USDC at a 1:1 ratio with no fee via `psm.buyGemNoFee`, sending USDC to the proxy.
 
 The function signature is as follows:
 
@@ -34479,13 +34395,13 @@ function transferTokenLayerZero(address oftAddress, uint256 amount, uint32 desti
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3 - Rate Limit Management [Core]  <!-- UUID: 73da45c9-78eb-49f3-a1d5-593780e9d362 -->
 
-The documents herein define the protocol for querying, setting, and adjusting `RateLimits` for Instances using their `RateLimitID`s. The Rate Limits must be maintained in line with Obex's strategy, market conditions, and security considerations.
+The documents herein define the protocol for querying, setting, and adjusting Rate Limits for Instances using their Rate Limit IDs. The Rate Limits must be maintained in line with Obex's strategy, market conditions, and security considerations.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.1 - Get Rate Limit Data [Core]  <!-- UUID: 716b493e-d102-47c8-8f87-bcb1c809c8ee -->
 
-Anyone can query the full rate limit data for a specific key. Calling this function will carry out the following actions:
+Anyone can query the full Rate Limit data for a specific key. Calling this function will carry out the following actions:
 
-- The contract will return the stored RateLimitData struct from the _data mapping for the key.
+- The contract will return the stored `RateLimitData` struct from the `_data` mapping for the key.
 
 The function signature is as follows:
 
@@ -34495,12 +34411,12 @@ function getRateLimitData(bytes32 key) external override view returns (RateLimit
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.2 - Set Rate Limit Data [Core]  <!-- UUID: 993bbc35-1692-4c1b-87b2-de5997e90bf5 -->
 
-Only an operator with the admin role is able to set or update rate limit data for a specific key, including maxAmount, slope, and historical values. There are two overloads for flexibility. Calling these functions will carry out the following actions:
+Only an operator with the admin role is able to set or update Rate Limit data for a specific key, including `maxAmount`, `slope`, and historical values. There are two overloads for flexibility. Calling these functions will carry out the following actions:
 
-- The contract will require that lastAmount is less than or equal to maxAmount, reverting with "RateLimits/invalid-lastAmount" if not.
-- The contract will require that lastUpdated is less than or equal to the current block timestamp, reverting with "RateLimits/invalid-lastUpdated" if not.
-- The contract will store the provided data in the _data mapping as a RateLimitData struct.
-- The contract will emit a RateLimitDataSet event with the key and provided values.
+- The contract will require that `lastAmount` is less than or equal to `maxAmount`, reverting with `"RateLimits/invalid-lastAmount"` if not.
+- The contract will require that `lastUpdated` is less than or equal to the current block timestamp, reverting with `"RateLimits/invalid-lastUpdated"` if not.
+- The contract will store the provided data in the `_data` mapping as a `RateLimitData` struct.
+- The contract will emit a `RateLimitDataSet` event with the key and provided values.
 
 The function signatures are as follows:
 
@@ -34514,9 +34430,9 @@ function setRateLimitData(bytes32 key, uint256 maxAmount, uint256 slope) externa
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.3 - Set Unlimited Rate Limit Data [Core]  <!-- UUID: 37aed332-50c8-4392-91be-095bd13139d1 -->
 
-Only an operator with the admin role is able to set unlimited rate limit data for a specific key by configuring it with maximum values. Calling this function will carry out the following actions:
+Only an operator with the admin role is able to set unlimited Rate Limit data for a specific key by configuring it with maximum values. Calling this function will carry out the following actions:
 
-- The contract will call setRateLimitData internally with type(uint256).max for maxAmount and lastAmount, 0 for slope, and the current block timestamp for lastUpdated.
+- The contract will call `setRateLimitData` internally with `type(uint256).max` for `maxAmount` and `lastAmount`, 0 for `slope`, and the current block timestamp for `lastUpdated`.
 
 The function signature is as follows:
 
@@ -34526,11 +34442,11 @@ function setUnlimitedRateLimitData(bytes32 key) external override
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.4 - Get Current Rate Limit [Core]  <!-- UUID: f629bb8f-afb2-4bfc-b7fa-3f5fbaa2c2f9 -->
 
-Anyone can query the current rate limit value for a specific key, accounting for time-based slope accrual. Calling this function will carry out the following actions:
+Anyone can query the current Rate Limit value for a specific key, accounting for time-based slope accrual. Calling this function will carry out the following actions:
 
-- The contract will retrieve the RateLimitData for the key from the _data mapping.
-- If maxAmount is type(uint256).max (unlimited case), the contract will return type(uint256).max.
-- Otherwise, the contract will calculate and return the minimum of (slope * time elapsed since lastUpdated + lastAmount) and maxAmount.
+- The contract will retrieve the `RateLimitData` for the key from the `_data` mapping.
+- If `maxAmount` is `type(uint256).max` (unlimited case), the contract will return `type(uint256).max`.
+- Otherwise, the contract will calculate and return the minimum of (`slope` * time elapsed since `lastUpdated` + `lastAmount`) and `maxAmount`.
 
 The function signature is as follows:
 
@@ -34540,16 +34456,16 @@ function getCurrentRateLimit(bytes32 key) public override view returns (uint256)
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.5 - Trigger Rate Limit Decrease [Core]  <!-- UUID: 2fc640dc-1f48-4167-a700-cb54f2cb1097 -->
 
-Only an operator with the controller role can trigger a decrease in the rate limit for a specific key by a given amount. Calling this function will carry out the following actions:
+Only an operator with the controller role can trigger a decrease in the Rate Limit for a specific key by a given amount. Calling this function will carry out the following actions:
 
-- The contract will retrieve the RateLimitData storage for the key from the data mapping.
-- The contract will require that maxAmount is greater than 0, reverting with "RateLimits/zero-maxAmount" if not.
-- If maxAmount is type(uint256).max (unlimited case), the contract will return type(uint256).max without changes.
-- The contract will calculate the currentRateLimit using getCurrentRateLimit.
-- The contract will require that amountToDecrease is less than or equal to currentRateLimit, reverting with "RateLimits/rate-limit-exceeded" if not.
-- The contract will update lastAmount to currentRateLimit minus amountToDecrease and set lastUpdated to the current block timestamp.
-- The contract will emit a RateLimitDecreaseTriggered event with the key, amountToDecrease, currentRateLimit, and newLimit.
-- The contract will return the newLimit.
+- The contract will retrieve the `RateLimitData` storage for the key from the `_data` mapping.
+- The contract will require that `maxAmount` is greater than 0, reverting with `"RateLimits/zero-maxAmount"` if not.
+- If `maxAmount` is `type(uint256).max` (unlimited case), the contract will return `type(uint256).max` without changes.
+- The contract will calculate the `currentRateLimit` using `getCurrentRateLimit`.
+- The contract will require that `amountToDecrease` is less than or equal to `currentRateLimit`, reverting with `"RateLimits/rate-limit-exceeded"` if not.
+- The contract will update `lastAmount` to `currentRateLimit` minus `amountToDecrease` and set `lastUpdated` to the current block timestamp.
+- The contract will emit a `RateLimitDecreaseTriggered` event with the key, `amountToDecrease`, `currentRateLimit`, and `newLimit`.
+- The contract will return the `newLimit`.
 
 The function signature is as follows:
 
@@ -34575,7 +34491,7 @@ The documents herein define all the possible actions that can be taken in case o
 
 ###### A.6.1.1.5.2.6.1.2.2.3.1 - Remove Compromised Relayer As Freezer [Core]  <!-- UUID: 15c966fc-e579-4277-abb0-6f0b9ad5cbce -->
 
-In the event of a compromised Relayer, the `FREEZER_ROLE` can call the function to `removeRelayer` from the Controller contract. Only an operator with the freezer role can remove a relayer. To do so, they must call the `removeRelayer` function on the Controller contract on mainnet, providing the compromised relayer’s address. Calling this function will carry out the following actions:
+In the event of a compromised Relayer, the `FREEZER` role can call the function to `removeRelayer` from the Controller contract. Only an operator with the freezer role can remove a relayer. To do so, they must call the `removeRelayer` function on the Controller contract on mainnet, providing the compromised relayer’s address. Calling this function will carry out the following actions:
 
 - The contract will confirm the caller holds the freezer role. If the caller does not have the freezer role, the transaction will revert.
 - The contract will revoke the relayer role from the specified address.
@@ -34625,7 +34541,7 @@ The function call is as follows:
 burnUSDS(usds.balanceOf(address(proxy)))
 ```
 
-More detailed instructions on the code to execute this, see [A.6.1.1.5.2.6.1.2.2.1.2.1.2.1.2 - Burn USDS](1e27b007-ed34-4c15-9116-d62145572dce).
+For more detailed instructions on the code to execute this, see [A.6.1.1.5.2.6.1.2.2.1.2.1.2.1.2 - Burn USDS](1e27b007-ed34-4c15-9116-d62145572dce).
 
 ###### A.6.1.1.5.2.6.1.2.3 - Allocation Strategy [Core]  <!-- UUID: 5611a719-923b-4d95-b246-5bc788d55307 -->
 
@@ -34687,17 +34603,17 @@ The documents herein define the Instance contract addresses.
 
 `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48`
 
-###### A.6.1.1.5.2.6.1.3.1.1.1.2.3 - RateLimitIDs [Core]  <!-- UUID: d2d46842-e9dd-4f88-bfa5-5e947381f70b -->
+###### A.6.1.1.5.2.6.1.3.1.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: d2d46842-e9dd-4f88-bfa5-5e947381f70b -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 97344456-e215-42e5-a149-89f0276e1b4c -->
+###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 97344456-e215-42e5-a149-89f0276e1b4c -->
 
-The inflow RateLimitID is: `0x99a69e57b2f387f999d6adff6eb2e707b59fdb54f06ca6211b4f20956e9bfe10`
+The inflow Rate Limit ID is: `0x99a69e57b2f387f999d6adff6eb2e707b59fdb54f06ca6211b4f20956e9bfe10`
 
-###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: c4e18b43-5009-4c77-8781-bfc053d2c606 -->
+###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: c4e18b43-5009-4c77-8781-bfc053d2c606 -->
 
-The outflow RateLimitID is: `0x64e6fd9d694640eebeeefc7b5abe32ef09bbabaa3d4e60221461d05a9577dc57`
+The outflow Rate Limit ID is: `0x64e6fd9d694640eebeeefc7b5abe32ef09bbabaa3d4e60221461d05a9577dc57`
 
 ###### A.6.1.1.5.2.6.1.3.1.1.1.2.4 - Rate Limits [Core]  <!-- UUID: db184982-3dca-493b-b2a9-640196443cd8 -->
 
@@ -34705,14 +34621,14 @@ The current `maxAmount` and `slope` for this conduit’s inflow/outflow are defi
 
 ###### A.6.1.1.5.2.6.1.3.1.1.1.2.4.1 - Inflow Rate Limit [Core]  <!-- UUID: 3776ec7d-668c-496d-aaa7-094ba92e496f -->
 
-The deposit rate limit parameters are:
+The deposit Rate Limit parameters are:
 
 - `maxAmount`: 100,000,000 USDC
 - `slope`: 20,000,000 USDC per day
 
 ###### A.6.1.1.5.2.6.1.3.1.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: b29ac1d6-4cbd-46db-b77c-2f02d9705936 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
@@ -34733,7 +34649,7 @@ The documents herein define the steps for a relayer to redeem vault shares from 
 Only an operator with the relayer role can request the redemption of shares from Maple. To do so, they must call the `requestMapleRedemption` function on the Controller contract on mainnet, providing the Maple token address and the number of shares to request. All Maple redemption operations are performed on behalf of the ALM Proxy and the destination address is always set to the proxy by the contract. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the redemption amount is within the allowed rate limit for the specified vault and decrease the rate limit for the redemption amount.
+- The contract will ensure the redemption amount is within the allowed Rate Limit for the specified vault and decrease the Rate Limit for the redemption amount.
 - The contract will submit a redemption request to the vault. Assets will not be received immediately; they must be claimed in a separate step after the vault processes the redemption.
 
 The function signature is as follows:
@@ -34747,7 +34663,7 @@ function requestMapleRedemption(address mapleToken, uint256 shares) external
 Only an operator with the relayer role can cancel a previously requested redemption of shares from Maple. To do so, they must call the `cancelMapleRedemption` function on the Controller contract on mainnet, providing the Maple token address and the number of shares to cancel. All Maple cancellations of redemption operations are performed on behalf of the ALM Proxy. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will check that a rate limit exists for the asset. If no rate limit exists the transaction will revert.
+- The contract will check that a Rate Limit exists for the asset. If no Rate Limit exists the transaction will revert.
 - The contract will submit a cancellation request to the vault, removing the specified number of shares from the pending redemption.
 
 The function signature is as follows:
@@ -36151,36 +36067,45 @@ The buffer amount below the maximum debt ceiling is (`DEBT_CEILING_BUFFER`):
 
 ###### A.6.1.1.6.2.6.1.2.1.1.3 - Rate Limits [Core]  <!-- UUID: cdda3be6-f632-44a7-aaae-b5ee01442bd6 -->
 
-The documents herein list the Rate Limits for the Pattern Liquidity Layer on each blockchain.
+The documents herein list the controller-wide Rate Limit IDs and Rate Limits for the Pattern Liquidity Layer on each blockchain.
 
-###### A.6.1.1.6.2.6.1.2.1.1.3.1 - Ethereum Mainnet [Core]  <!-- UUID: 08ac5921-06ce-4b7d-9dfa-7a466ed9e7de -->
+###### A.6.1.1.6.2.6.1.2.1.1.3.1 - Monolithic ALM Rate Limit IDs [Core]  <!-- UUID: 826ed142-5083-47c5-b8b9-ba2d21e1ab1b -->
 
-The documents herein list the current `RateLimits` for the Pattern Liquidity Layer on Ethereum Mainnet.
+The documents herein list the controller-wide Rate Limit IDs for the monolithic ALM Controller of the Pattern Liquidity Layer on each blockchain. Instance-specific Rate Limit IDs are specified in each Instance Configuration Document.
 
-###### A.6.1.1.6.2.6.1.2.1.1.3.1.1 - Ethereum Mainnet USDS [Core]  <!-- UUID: bda93796-f235-4b48-a131-b84fdd5bc920 -->
+###### A.6.1.1.6.2.6.1.2.1.1.3.1.1 - Ethereum Mainnet [Core]  <!-- UUID: f1ecabe6-d053-49d3-832f-64bb2db819ce -->
 
-The maximum mint, burn, and swap for USDS on Ethereum Mainnet are located herein.
+The documents herein list the controller-wide Rate Limit IDs for the monolithic ALM Controller of the Pattern Liquidity Layer on Ethereum Mainnet.
 
-###### A.6.1.1.6.2.6.1.2.1.1.3.1.1.1 - USDS Mint Maximum [Core]  <!-- UUID: c71c498c-1529-4bf1-9520-b0a580ce1ffb -->
+###### A.6.1.1.6.2.6.1.2.1.1.3.1.1.1 - USDS Mint Rate Limit ID [Core]  <!-- UUID: 85ebad2a-2525-4cae-bab1-bf0a1f4e3c07 -->
+
+The `LIMIT_USDS_MINT` Rate Limit ID is: `0xcb0537d5e5dba65a8edbac12555995860e5b8e1b70996011edb1ca8173e56d3c`.
+
+###### A.6.1.1.6.2.6.1.2.1.1.3.1.1.2 - USDS For USDC Swap Rate Limit ID [Core]  <!-- UUID: 55cfb2e0-8664-4424-90af-4e8cec758980 -->
+
+The `LIMIT_USDS_TO_USDC` Rate Limit ID is: `0x00d4cb8ac2838f11d95b0136a919a13b994f920024aba35eee16dc433c65851c`.
+
+###### A.6.1.1.6.2.6.1.2.1.1.3.2 - Monolithic ALM Rate Limits [Core]  <!-- UUID: 87915fad-f914-47a8-bc19-15958024ab80 -->
+
+The documents herein list the controller-wide Rate Limits for the monolithic ALM Controller of the Pattern Liquidity Layer on each blockchain. Instance-specific Rate Limits are specified in each Instance Configuration Document.
+
+###### A.6.1.1.6.2.6.1.2.1.1.3.2.1 - Ethereum Mainnet [Core]  <!-- UUID: 08ac5921-06ce-4b7d-9dfa-7a466ed9e7de -->
+
+The documents herein list the current controller-wide Rate Limits for the monolithic ALM Controller of the Pattern Liquidity Layer on Ethereum Mainnet.
+
+###### A.6.1.1.6.2.6.1.2.1.1.3.2.1.1 - USDS Mint Maximum [Core]  <!-- UUID: c71c498c-1529-4bf1-9520-b0a580ce1ffb -->
 
 The maximum amount of USDS that can be minted within the Pattern Liquidity Layer (`LIMIT_USDS_MINT`) is specified in the document herein.
 
 - `maxAmount`: 100,000,000 USDS
 - `slope`: 50,000,000 USDS per day
 
-###### A.6.1.1.6.2.6.1.2.1.1.3.1.1.2 - USDS Burn Maximum [Core]  <!-- UUID: 55c46a1a-5a5a-44b6-a184-c7dbe4a4f68d -->
+###### A.6.1.1.6.2.6.1.2.1.1.3.2.1.2 - USDS For USDC Swap Maximum [Core]  <!-- UUID: c73a58b7-0931-44ab-8599-eca4dc70194a -->
 
-The maximum amount of USDS that can be burned within the Pattern Liquidity Layer (`LIMIT_USDS_BURN`) is specified in the document herein.
+The maximum amount that can be swapped from USDS to USDC by the Pattern Liquidity Layer in the Mainnet PSM (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Pattern Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Pattern Artifact.
-
-###### A.6.1.1.6.2.6.1.2.1.1.3.1.1.3 - USDS For USDC Swap Maximum [Core]  <!-- UUID: c73a58b7-0931-44ab-8599-eca4dc70194a -->
-
-The maximum amount of USDS that can be swapped for USDC by the Pattern Liquidity Layer in the Mainnet PSM (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
-
-- `maxAmount`: 100,000,000 USDS
-- `slope`: 50,000,000 USDS per day
+- `maxAmount`: 100,000,000 USDC
+- `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.6.2.6.1.2.1.1.4 - On-chain Parameters [Core]  <!-- UUID: d3dc636f-e81d-4889-a84c-d7818ef48b6b -->
 
@@ -36208,7 +36133,7 @@ The documents herein define multisigs that have privileged access to manage the 
 
 ###### A.6.1.1.6.2.6.1.2.1.2.2.1 - Relayer Multisig [Core]  <!-- UUID: 42f3ceba-f9bc-48bb-aa89-dde3feb21479 -->
 
-The Relayer Multisig has the `RELAYER_ROLE` as defined in [A.6.1.1.6.2.6.1.2.2.1.1.2 - Relayer Role](905e342b-8dca-4fbc-8673-f6fabb6b29fd) and is controlled by Operational GovOps Soter Labs.
+The Relayer Multisig has the `RELAYER` role as defined in [A.6.1.1.6.2.6.1.2.2.1.1.2 - Relayer Role](905e342b-8dca-4fbc-8673-f6fabb6b29fd) and is controlled by Operational GovOps Soter Labs.
 
 ###### A.6.1.1.6.2.6.1.2.1.2.2.1.1 - Address [Core]  <!-- UUID: 77969281-5739-4eba-a856-6b89259b26e1 -->
 
@@ -36224,7 +36149,7 @@ The signers of the Relayer Multisig are three (3) addresses controlled by Operat
 
 ###### A.6.1.1.6.2.6.1.2.1.2.2.1.4 - Usage Standards [Core]  <!-- UUID: 9fd84c4e-5160-4b87-857d-8dde97d08ff2 -->
 
-The signers of the Relayer Multisig must use the Multisig to exercise the `RELAYER_ROLE` in accordance with the instructions specified in the Pattern Artifact.
+The signers of the Relayer Multisig must use the Multisig to exercise the `RELAYER` role in accordance with the instructions specified in the Pattern Artifact.
 
 ###### A.6.1.1.6.2.6.1.2.1.2.2.1.5 - Modification [Core]  <!-- UUID: 066ac9dc-3020-4d14-bafe-43e62bacdb90 -->
 
@@ -36232,7 +36157,7 @@ Operational GovOps Soter Labs can change the signers of the Relayer Multisig at 
 
 ###### A.6.1.1.6.2.6.1.2.1.2.2.2 - Freezer Multisig [Core]  <!-- UUID: 841e629e-c887-48ec-8219-e0b1c86145d6 -->
 
-The Freezer Multisig has the `FREEZER_ROLE` as defined in [A.6.1.1.6.2.6.1.2.2.1.1.4 - Freezer Role](62db1fa2-9958-4692-a2af-907feb5d2c72).
+The Freezer Multisig has the `FREEZER` role as defined in [A.6.1.1.6.2.6.1.2.2.1.1.4 - Freezer Role](62db1fa2-9958-4692-a2af-907feb5d2c72).
 
 ###### A.6.1.1.6.2.6.1.2.1.2.2.2.1 - Address [Core]  <!-- UUID: 008e670d-d877-475a-96f2-950aa0d6c072 -->
 
@@ -36296,15 +36221,15 @@ constructor(address admin_) {
 
 ###### A.6.1.1.6.2.6.1.2.2.1.1.2 - Relayer Role [Core]  <!-- UUID: 905e342b-8dca-4fbc-8673-f6fabb6b29fd -->
 
-The `RELAYER_ROLE` is the address for the Pattern Liquidity Layer ALM Planner off-chain system that calls functions on `Controller` contracts to perform actions on behalf of the `ALMProxy` contract. The Relayer Role may be granted to an address by any address holding the `DEFAULT_ADMIN_ROLE`. The Relayer Role may be removed from an address by any address holding the `DEFAULT_ADMIN_ROLE` or the `FREEZER_ROLE`.
+The `RELAYER` role is the address for the Pattern Liquidity Layer ALM Planner off-chain system that calls functions on `Controller` contracts to perform actions on behalf of the `ALMProxy` contract. The Relayer Role may be granted to an address by any address holding the `DEFAULT_ADMIN_ROLE`. The Relayer Role may be removed from an address by any address holding the `DEFAULT_ADMIN_ROLE` or the `FREEZER` role.
 
 ###### A.6.1.1.6.2.6.1.2.2.1.1.3 - ALM Controller Role [Core]  <!-- UUID: 090b5728-5338-4ab7-83bf-15b213758616 -->
 
-The `ALM_CONTROLLER_ROLE` is the address of the role that can call the `call` functions on the `ALMProxy` contract and update `RateLimits` contract. It includes the `MainnetController` and `ForeignController` contracts. ALM Controller contracts are accessed and modified via the Relayer Role.
+The `CONTROLLER` role in the `ALMProxy` and `RateLimits` contracts is held by the Pattern `MainnetController` contract. Within `ALMProxy`, the `MainnetController` contract is permitted to call the `doCall`, `doCallWithValue` and `doDelegateCall` functions. Within `RateLimits`, the `MainnetController` contract is permitted to call the `triggerRateLimitDecrease` and `triggerRateLimitIncrease` functions.
 
 ###### A.6.1.1.6.2.6.1.2.2.1.1.4 - Freezer Role [Core]  <!-- UUID: 62db1fa2-9958-4692-a2af-907feb5d2c72 -->
 
-The `FREEZER_ROLE` is the address of the emergency role that can remove a compromised Relayer.
+The `FREEZER` role is the address of the emergency role that can remove a compromised Relayer.
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2 - Controller Functions [Core]  <!-- UUID: a4dba2f1-0f11-4a04-9982-ba41674bcec9 -->
 
@@ -36443,7 +36368,7 @@ function transferAsset(address asset, address destination, uint256 amount) exter
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.3 - ERC-4626 Functions [Core]  <!-- UUID: c6dcf1ab-9861-4a41-9edc-ea79b705db2d -->
 
-The documents herein define the general Pattern Liquidity Layer operational procedures for interacting with ERC-4626-compliant tokenized vaults. ERC-4626 is a standard interface for vaults representing shares of an underlying ERC-20 token. Pattern Liquidity Layer can integrate with various ERC-4626 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and rate limits), refer to the relevant ERC-4626 Instance Configuration Document.
+The documents herein define the general Pattern Liquidity Layer operational procedures for interacting with ERC-4626-compliant tokenized vaults. ERC-4626 is a standard interface for vaults representing shares of an underlying ERC-20 token. Pattern Liquidity Layer can integrate with various ERC-4626 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and Rate Limits), refer to the relevant ERC-4626 Instance Configuration Document.
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.3.1 - Deposit To ERC-4626 Vault [Core]  <!-- UUID: 2dd9a377-0fc7-483a-8942-9eb668b8e334 -->
 
@@ -36451,10 +36376,10 @@ The documents herein define the steps for a relayer to deposit assets from the A
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.3.1.1 - depositERC4626 Function [Core]  <!-- UUID: 04ac423a-ef3a-42a2-87de-745da9afded3 -->
 
-Only an operator with the relayer role can deposit assets into an ERC-4626 vault. To do so, they must call the `depositERC4626` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The rate limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
+Only an operator with the relayer role can deposit assets into an ERC-4626 vault. To do so, they must call the `depositERC4626` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the deposit amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the deposit amount is within the allowed Rate Limit for the specified vault.
 - The contract will approve the vault to spend the underlying asset from the ALM Proxy. The approval and deposit are both performed from the ALM Proxy address.
 - The contract will deposit the specified amount into the vault, and the ALM Proxy will receive the corresponding number of vault shares.
 
@@ -36473,7 +36398,7 @@ The documents herein define the steps for a relayer to withdraw a specified amou
 Only an operator with the relayer role can withdraw assets from an ERC-4626 vault. To do so, they must call the `withdrawERC4626` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to withdraw. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for withdrawal; otherwise, the transaction will revert. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the withdrawal amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the withdrawal amount is within the allowed Rate Limit for the specified vault.
 - The contract will withdraw the specified amount from the vault, burning the necessary number of vault shares held by the ALM Proxy as part of the withdrawal process.
 - The withdrawn assets will be sent to the ALM Proxy.
 
@@ -36493,7 +36418,7 @@ Only an operator with the relayer role can redeem vault shares for the underlyin
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
 - The contract will redeem the specified number of shares from the vault, sending the resulting assets to the ALM Proxy.
-- After redemption, the contract will update the withdrawal rate limit based on the amount of assets received.
+- After redemption, the contract will update the withdrawal Rate Limit based on the amount of assets received.
 
 The function signature is as follows:
 
@@ -36503,7 +36428,7 @@ function redeemERC4626(address token, uint256 shares) external returns (uint256 
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.4 - ERC-7540 Functions [Core]  <!-- UUID: f11f72f7-5f70-43e0-ad48-1b3285211284 -->
 
-The documents herein define the general Pattern Liquidity Layer operational procedures for interacting with ERC-7540-compliant tokenized vaults. ERC-7540 is a standard interface for vaults representing and managing multiple underlying assets within a single vault. Pattern Liquidity Layer can integrate with various ERC-7540 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and rate limits), refer to the relevant ERC-7540 Instance Configuration Document.
+The documents herein define the general Pattern Liquidity Layer operational procedures for interacting with ERC-7540-compliant tokenized vaults. ERC-7540 is a standard interface for vaults representing and managing multiple underlying assets within a single vault. Pattern Liquidity Layer can integrate with various ERC-7540 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and Rate Limits), refer to the relevant ERC-7540 Instance Configuration Document.
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.4.1 - Deposit To ERC-7540 Vault [Core]  <!-- UUID: 9cb65647-4f82-44a6-9b55-25384e7a6cf6 -->
 
@@ -36514,7 +36439,7 @@ The documents herein define the steps for a relayer to request and claim deposit
 Only an operator with the relayer role can request a deposit into an ERC-7540 vault. To do so, they must call the `requestDepositERC7540` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the deposit amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the deposit amount is within the allowed Rate Limit for the specified vault.
 - The contract will approve the vault to spend the underlying asset from the ALM Proxy. The approval and deposit are both performed from the ALM Proxy address.
 - The contract will submit a deposit request to the vault. Shares will not be received immediately; they must be claimed in a separate step after the vault processes the deposit.
 
@@ -36544,10 +36469,10 @@ The documents herein define the steps for a relayer to request and redeem vault 
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.4.2.1 - requestRedeemERC7540 Function [Core]  <!-- UUID: e637cc53-2243-483f-afa2-d3e92a3365fd -->
 
-Only an operator with the relayer role can request the redemption of shares from an ERC-7540 vault. To do so, they must call the `requestRedeemERC7540` function on the Controller contract on mainnet, providing the vault token address and the number of shares to redeem. The rate limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
+Only an operator with the relayer role can request the redemption of shares from an ERC-7540 vault. To do so, they must call the `requestRedeemERC7540` function on the Controller contract on mainnet, providing the vault token address and the number of shares to redeem. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the redemption amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the redemption amount is within the allowed Rate Limit for the specified vault.
 - The contract will submit a redemption request to the vault. Assets will not be received immediately; they must be claimed in a separate step after the vault processes the redemption.
 
 The function signature is as follows:
@@ -36580,11 +36505,11 @@ The documents herein define a series of operations for an operator to `swap` USD
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.5.1.1 - swapUSDSToDAI Function [Core]  <!-- UUID: b28a88b4-bb7f-4f7b-a538-cb394ce6ce23 -->
 
-Only an operator with the relayer role can swap USDS to Dai. To do so, they must call the `swapUSDSToDAI` function on the Controller contract on mainnet, providing the usdsAmount. The operation will only succeed if the Proxy holds enough USDS for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap USDS to Dai. To do so, they must call the `swapUSDSToDAI` function on the Controller contract on mainnet, providing the `usdsAmount`. The operation will only succeed if the Proxy holds enough USDS for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will approve the DaiUsds migrator to spend the specified USDS amount from the Proxy.
-- The contract will swap USDS to Dai at a 1:1 ratio by calling the `usdsToDai` function on the migrator, sending the resulting DAI to the proxy.
+- The contract will approve the `DaiUsds` migrator to spend the specified USDS amount from the Proxy.
+- The contract will swap USDS to Dai at a 1:1 ratio by calling the `usdsToDai` function on the migrator, sending the resulting Dai to the proxy.
 
 The function signature is as follows:
 
@@ -36598,10 +36523,10 @@ The documents herein define a series of operations for an operator to `swap` Dai
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.5.2.1 - swapDAIToUSDS Function [Core]  <!-- UUID: 06ba856a-91a7-43b5-b4d7-9f392df360d4 -->
 
-Only an operator with the relayer role can swap Dai to USDS. To do so, they must call the `swapDAIToUSDS` function on the Controller contract on mainnet, providing the daiAmount. The operation will only succeed if the Proxy holds enough Dai for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap Dai to USDS. To do so, they must call the `swapDAIToUSDS` function on the Controller contract on mainnet, providing the `daiAmount`. The operation will only succeed if the Proxy holds enough Dai for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will approve the DaiUsds migrator to spend the specified Dai amount from the Proxy.
+- The contract will approve the `DaiUsds` migrator to spend the specified Dai amount from the Proxy.
 - The contract will swap Dai to USDS at a 1:1 ratio by calling the `daiToUsds` function on the migrator, sending the resulting USDS to the proxy.
 
 The function signature is as follows:
@@ -36620,15 +36545,15 @@ The documents herein define a series of operations for an operator to `swap` USD
 
 ###### A.6.1.1.6.2.6.1.2.2.1.2.1.2.6.1.1 - swapUSDSToUSDC Function [Core]  <!-- UUID: b08f57de-599d-46e4-aabe-64b1db5a38ad -->
 
-Only an operator with the relayer role can swap USDS to USDC via the PSM. To do so, they must call the `swapUSDSToUSDC` function on the Controller contract on mainnet, providing the usdcAmount (denominated in 1e6 precision to match PSM USDC handling). The operation will only succeed if the ALM Proxy holds at least the equivalent amount of USDS for the swap; otherwise, the transaction will revert. The rate limit configuration serves as whitelisting for swaps. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap USDS to USDC via the PSM. To do so, they must call the `swapUSDSToUSDC` function on the Controller contract on mainnet, providing the `usdcAmount` (denominated in 1e6 precision to match PSM USDC handling). The operation will only succeed if the ALM Proxy holds at least the equivalent amount of USDS for the swap; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for swaps. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the swap amount is within the allowed rate limit (LIMIT_USDS_TO_USDC) for the PSM.
-- The contract will convert the USDC amount to an 18-decimal format using psmTo18ConversionFactor.
-- The contract will approve the daiUsds contract to spend the converted amount from the ALM Proxy.
-- The contract will swap USDS to Dai at a 1:1 ratio via daiUsds, sending Dai to the proxy.
+- The contract will ensure the swap amount is within the allowed Rate Limit (`LIMIT_USDS_TO_USDC`) for the PSM.
+- The contract will convert the USDC amount to an 18-decimal format using `psmTo18ConversionFactor`.
+- The contract will approve the `DaiUsds` migrator to spend the converted amount from the ALM Proxy.
+- The contract will swap USDS to Dai at a 1:1 ratio via the `DaiUsds` migrator, sending Dai to the proxy.
 - The contract will approve the PSM to spend the Dai.
-- The contract will swap Dai to USDC at a 1:1 ratio with no fee via psm.buyGemNoFee, sending USDC to the proxy.
+- The contract will swap Dai to USDC at a 1:1 ratio with no fee via `psm.buyGemNoFee`, sending USDC to the proxy.
 
 The function signature is as follows:
 
@@ -36683,13 +36608,13 @@ function transferTokenLayerZero(address oftAddress, uint256 amount, uint32 desti
 
 ###### A.6.1.1.6.2.6.1.2.2.1.3 - Rate Limit Management [Core]  <!-- UUID: 2b03d21b-d03a-4c0e-8d90-d5a2f5dd9140 -->
 
-The documents herein define the protocol for querying, setting, and adjusting `RateLimits` for Instances using their `RateLimitID`s. The Rate Limits must be maintained in line with Pattern's strategy, market conditions, and security considerations.
+The documents herein define the protocol for querying, setting, and adjusting Rate Limits for Instances using their Rate Limit IDs. The Rate Limits must be maintained in line with Pattern's strategy, market conditions, and security considerations.
 
 ###### A.6.1.1.6.2.6.1.2.2.1.3.1 - Get Rate Limit Data [Core]  <!-- UUID: f46cbe06-e7df-4a92-8972-cd21bf9be2c5 -->
 
-Anyone can query the full rate limit data for a specific key. Calling this function will carry out the following actions:
+Anyone can query the full Rate Limit data for a specific key. Calling this function will carry out the following actions:
 
-- The contract will return the stored RateLimitData struct from the _data mapping for the key.
+- The contract will return the stored `RateLimitData` struct from the `_data` mapping for the key.
 
 The function signature is as follows:
 
@@ -36699,12 +36624,12 @@ function getRateLimitData(bytes32 key) external override view returns (RateLimit
 
 ###### A.6.1.1.6.2.6.1.2.2.1.3.2 - Set Rate Limit Data [Core]  <!-- UUID: 89b060bd-1026-46ec-ab32-d032edb58f83 -->
 
-Only an operator with the admin role is able to set or update rate limit data for a specific key, including maxAmount, slope, and historical values. There are two overloads for flexibility. Calling these functions will carry out the following actions:
+Only an operator with the admin role is able to set or update Rate Limit data for a specific key, including `maxAmount`, `slope`, and historical values. There are two overloads for flexibility. Calling these functions will carry out the following actions:
 
-- The contract will require that lastAmount is less than or equal to maxAmount, reverting with "RateLimits/invalid-lastAmount" if not.
-- The contract will require that lastUpdated is less than or equal to the current block timestamp, reverting with "RateLimits/invalid-lastUpdated" if not.
-- The contract will store the provided data in the _data mapping as a RateLimitData struct.
-- The contract will emit a RateLimitDataSet event with the key and provided values.
+- The contract will require that `lastAmount` is less than or equal to `maxAmount`, reverting with `"RateLimits/invalid-lastAmount"` if not.
+- The contract will require that `lastUpdated` is less than or equal to the current block timestamp, reverting with `"RateLimits/invalid-lastUpdated"` if not.
+- The contract will store the provided data in the `_data` mapping as a `RateLimitData` struct.
+- The contract will emit a `RateLimitDataSet` event with the key and provided values.
 
 The function signatures are as follows:
 
@@ -36718,9 +36643,9 @@ function setRateLimitData(bytes32 key, uint256 maxAmount, uint256 slope) externa
 
 ###### A.6.1.1.6.2.6.1.2.2.1.3.3 - Set Unlimited Rate Limit Data [Core]  <!-- UUID: 7c4bdc16-13e0-47b4-8988-18e9720eb292 -->
 
-Only an operator with the admin role is able to set unlimited rate limit data for a specific key by configuring it with maximum values. Calling this function will carry out the following actions:
+Only an operator with the admin role is able to set unlimited Rate Limit data for a specific key by configuring it with maximum values. Calling this function will carry out the following actions:
 
-- The contract will call setRateLimitData internally with type(uint256).max for maxAmount and lastAmount, 0 for slope, and the current block timestamp for lastUpdated.
+- The contract will call `setRateLimitData` internally with `type(uint256).max` for `maxAmount` and `lastAmount`, 0 for `slope`, and the current block timestamp for `lastUpdated`.
 
 The function signature is as follows:
 
@@ -36730,11 +36655,11 @@ function setUnlimitedRateLimitData(bytes32 key) external override
 
 ###### A.6.1.1.6.2.6.1.2.2.1.3.4 - Get Current Rate Limit [Core]  <!-- UUID: b0afea3f-9ff2-4462-a771-522b1256a343 -->
 
-Anyone can query the current rate limit value for a specific key, accounting for time-based slope accrual. Calling this function will carry out the following actions:
+Anyone can query the current Rate Limit value for a specific key, accounting for time-based slope accrual. Calling this function will carry out the following actions:
 
-- The contract will retrieve the RateLimitData for the key from the _data mapping.
-- If maxAmount is type(uint256).max (unlimited case), the contract will return type(uint256).max.
-- Otherwise, the contract will calculate and return the minimum of (slope * time elapsed since lastUpdated + lastAmount) and maxAmount.
+- The contract will retrieve the `RateLimitData` for the key from the `_data` mapping.
+- If `maxAmount` is `type(uint256).max` (unlimited case), the contract will return `type(uint256).max`.
+- Otherwise, the contract will calculate and return the minimum of (`slope` * time elapsed since `lastUpdated` + `lastAmount`) and `maxAmount`.
 
 The function signature is as follows:
 
@@ -36744,16 +36669,16 @@ function getCurrentRateLimit(bytes32 key) public override view returns (uint256)
 
 ###### A.6.1.1.6.2.6.1.2.2.1.3.5 - Trigger Rate Limit Decrease [Core]  <!-- UUID: 9f76a9bc-5451-4ff7-8dcd-153e4c47fe72 -->
 
-Only an operator with the controller role can trigger a decrease in the rate limit for a specific key by a given amount. Calling this function will carry out the following actions:
+Only an operator with the controller role can trigger a decrease in the Rate Limit for a specific key by a given amount. Calling this function will carry out the following actions:
 
-- The contract will retrieve the RateLimitData storage for the key from the data mapping.
-- The contract will require that maxAmount is greater than 0, reverting with "RateLimits/zero-maxAmount" if not.
-- If maxAmount is type(uint256).max (unlimited case), the contract will return type(uint256).max without changes.
-- The contract will calculate the currentRateLimit using getCurrentRateLimit.
-- The contract will require that amountToDecrease is less than or equal to currentRateLimit, reverting with "RateLimits/rate-limit-exceeded" if not.
-- The contract will update lastAmount to currentRateLimit minus amountToDecrease and set lastUpdated to the current block timestamp.
-- The contract will emit a RateLimitDecreaseTriggered event with the key, amountToDecrease, currentRateLimit, and newLimit.
-- The contract will return the newLimit.
+- The contract will retrieve the `RateLimitData` storage for the key from the `_data` mapping.
+- The contract will require that `maxAmount` is greater than 0, reverting with `"RateLimits/zero-maxAmount"` if not.
+- If `maxAmount` is `type(uint256).max` (unlimited case), the contract will return `type(uint256).max` without changes.
+- The contract will calculate the `currentRateLimit` using `getCurrentRateLimit`.
+- The contract will require that `amountToDecrease` is less than or equal to `currentRateLimit`, reverting with `"RateLimits/rate-limit-exceeded"` if not.
+- The contract will update `lastAmount` to `currentRateLimit` minus `amountToDecrease` and set `lastUpdated` to the current block timestamp.
+- The contract will emit a `RateLimitDecreaseTriggered` event with the key, `amountToDecrease`, `currentRateLimit`, and `newLimit`.
+- The contract will return the `newLimit`.
 
 The function signature is as follows:
 
@@ -36779,7 +36704,7 @@ The documents herein define all the possible actions that can be taken in case o
 
 ###### A.6.1.1.6.2.6.1.2.2.3.1 - Remove Compromised Relayer As Freezer [Core]  <!-- UUID: a7054e75-b492-4e49-bae6-41c786153fb2 -->
 
-In the event of a compromised Relayer, the `FREEZER_ROLE` can call the function to `removeRelayer` from the Controller contract. Only an operator with the freezer role can remove a relayer. To do so, they must call the `removeRelayer` function on the Controller contract on mainnet, providing the compromised relayer's address. Calling this function will carry out the following actions:
+In the event of a compromised Relayer, the `FREEZER` role can call the function to `removeRelayer` from the Controller contract. Only an operator with the freezer role can remove a relayer. To do so, they must call the `removeRelayer` function on the Controller contract on mainnet, providing the compromised relayer's address. Calling this function will carry out the following actions:
 
 - The contract will confirm the caller holds the freezer role. If the caller does not have the freezer role, the transaction will revert.
 - The contract will revoke the relayer role from the specified address.
@@ -36829,11 +36754,11 @@ The function call is as follows:
 burnUSDS(usds.balanceOf(address(proxy)))
 ```
 
-More detailed instructions on the code to execute this, see [A.6.1.1.6.2.6.1.2.2.1.2.1.2.1.2 - Burn USDS](886d04ba-23c3-45fb-ac5d-044288a621e1).
+For more detailed instructions on the code to execute this, see [A.6.1.1.6.2.6.1.2.2.1.2.1.2.1.2 - Burn USDS](886d04ba-23c3-45fb-ac5d-044288a621e1).
 
 ###### A.6.1.1.6.2.6.1.2.2.3.5 - Disable Transfer Asset Destination [Core]  <!-- UUID: fed5f63a-c61d-4c4b-b713-c7881a88c7d9 -->
 
-In order to disable a Transfer Asset destination, preventing any further transfers to it without recovering funds already transferred, the `setRateLimitData` function must be called, setting both `maxAmount` and `slope` to zero for the destination's RateLimitID. Because `setRateLimitData` requires the admin role, which is controlled by Sky Governance via the Pattern SubProxy, this action can only be performed through a Pattern Prime Spell, and is not immediate. For an immediate response, the Freezer can instead remove the Relayer, as specified in [A.6.1.1.6.2.6.1.2.2.3.1 - Remove Compromised Relayer As Freezer](a7054e75-b492-4e49-bae6-41c786153fb2), but this affects all of Pattern's Instances.
+In order to disable a Transfer Asset destination, preventing any further transfers to it without recovering funds already transferred, the `setRateLimitData` function must be called, setting both `maxAmount` and `slope` to zero for the destination's Rate Limit ID. Because `setRateLimitData` requires the admin role, which is controlled by Sky Governance via the Pattern SubProxy, this action can only be performed through a Pattern Prime Spell, and is not immediate. For an immediate response, the Freezer can instead remove the Relayer, as specified in [A.6.1.1.6.2.6.1.2.2.3.1 - Remove Compromised Relayer As Freezer](a7054e75-b492-4e49-bae6-41c786153fb2), but this affects all of Pattern's Instances.
 
 The function call is as follows:
 
@@ -36903,17 +36828,17 @@ The documents herein define the Instance contract addresses.
 
 `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48`
 
-###### A.6.1.1.6.2.6.1.3.1.1.1.2.3 - RateLimitIDs [Core]  <!-- UUID: b909a2b6-4fea-42f1-a883-6c4be70abd3c -->
+###### A.6.1.1.6.2.6.1.3.1.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: b909a2b6-4fea-42f1-a883-6c4be70abd3c -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are specified in the documents herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are specified in the documents herein.
 
-###### A.6.1.1.6.2.6.1.3.1.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 36faf4e4-dbef-488e-b1f3-a145c2058289 -->
+###### A.6.1.1.6.2.6.1.3.1.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 36faf4e4-dbef-488e-b1f3-a145c2058289 -->
 
-The inflow RateLimitID is: `0x99a69e57b2f387f999d6adff6eb2e707b59fdb54f06ca6211b4f20956e9bfe10`
+The inflow Rate Limit ID is: `0x99a69e57b2f387f999d6adff6eb2e707b59fdb54f06ca6211b4f20956e9bfe10`
 
-###### A.6.1.1.6.2.6.1.3.1.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: 8b64e6db-f656-47cc-939d-34d92e10048e -->
+###### A.6.1.1.6.2.6.1.3.1.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: 8b64e6db-f656-47cc-939d-34d92e10048e -->
 
-The outflow RateLimitID is: `0x64e6fd9d694640eebeeefc7b5abe32ef09bbabaa3d4e60221461d05a9577dc57`
+The outflow Rate Limit ID is: `0x64e6fd9d694640eebeeefc7b5abe32ef09bbabaa3d4e60221461d05a9577dc57`
 
 ###### A.6.1.1.6.2.6.1.3.1.1.1.2.4 - Rate Limits [Core]  <!-- UUID: 93912f1a-3f33-4584-9d4c-dd0a57571c4e -->
 
@@ -36921,14 +36846,14 @@ The current `maxAmount` and `slope` for this conduit's inflow/outflow are define
 
 ###### A.6.1.1.6.2.6.1.3.1.1.1.2.4.1 - Inflow Rate Limit [Core]  <!-- UUID: baf5e2d2-8d4f-4248-90ff-c3bb21972b62 -->
 
-The deposit rate limit parameters are:
+The deposit Rate Limit parameters are:
 
 - `maxAmount`: 100,000,000 USDC
 - `slope`: 20,000,000 USDC per day
 
 ###### A.6.1.1.6.2.6.1.3.1.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: 49a40f8d-e564-4cb3-bd6d-44d51bcba9c2 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
@@ -36949,7 +36874,7 @@ The documents herein define the steps for a relayer to redeem vault shares from 
 Only an operator with the relayer role can request the redemption of shares from Maple. To do so, they must call the `requestMapleRedemption` function on the Controller contract on mainnet, providing the Maple token address and the number of shares to request. All Maple redemption operations are performed on behalf of the ALM Proxy and the destination address is always set to the proxy by the contract. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the redemption amount is within the allowed rate limit for the specified vault and decrease the rate limit for the redemption amount.
+- The contract will ensure the redemption amount is within the allowed Rate Limit for the specified vault and decrease the Rate Limit for the redemption amount.
 - The contract will submit a redemption request to the vault. Assets will not be received immediately; they must be claimed in a separate step after the vault processes the redemption.
 
 The function signature is as follows:
@@ -36963,7 +36888,7 @@ function requestMapleRedemption(address mapleToken, uint256 shares) external
 Only an operator with the relayer role can cancel a previously requested redemption of shares from Maple. To do so, they must call the `cancelMapleRedemption` function on the Controller contract on mainnet, providing the Maple token address and the number of shares to cancel. All Maple cancellations of redemption operations are performed on behalf of the ALM Proxy. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will check that a rate limit exists for the asset. If no rate limit exists the transaction will revert.
+- The contract will check that a Rate Limit exists for the asset. If no Rate Limit exists the transaction will revert.
 - The contract will submit a cancellation request to the vault, removing the specified number of shares from the pending redemption.
 
 The function signature is as follows:
@@ -37008,13 +36933,21 @@ USDC
 
 The River SPV II Offramp address is `0xfD2cB7Ebbb339B9AA4E9C60e5aFa460F4888320F`, an externally owned account with an EIP-7702 delegation rather than a deployed contract.
 
-###### A.6.1.1.6.2.6.1.3.1.2.1.2.3 - Transfer RateLimitID [Core]  <!-- UUID: ec3df6ee-7317-41fe-a7f6-894d97a42544 -->
+###### A.6.1.1.6.2.6.1.3.1.2.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: 3f270b98-fb47-400f-bc47-57d070cce8b1 -->
 
-The Transfer RateLimitID is: `0x9e89eef868db62cc103dac9e8428957603e3ff835526132d10b5f1f327fc7605`.
+The specific Rate Limit ID(s) for this conduit's transfer are specified in the documents herein.
 
-###### A.6.1.1.6.2.6.1.3.1.2.1.2.4 - Transfer Rate Limit [Core]  <!-- UUID: 158d966f-bd51-4584-98fb-248164e201a3 -->
+###### A.6.1.1.6.2.6.1.3.1.2.1.2.3.1 - Transfer Rate Limit ID [Core]  <!-- UUID: ec3df6ee-7317-41fe-a7f6-894d97a42544 -->
 
-The transfer rate limit parameters are:
+The Transfer Rate Limit ID is: `0x9e89eef868db62cc103dac9e8428957603e3ff835526132d10b5f1f327fc7605`.
+
+###### A.6.1.1.6.2.6.1.3.1.2.1.2.4 - Rate Limits [Core]  <!-- UUID: 535a6256-a311-46a2-a22e-bc7554be34ef -->
+
+The current `maxAmount` and `slope` for this conduit's transfer are defined in the documents herein.
+
+###### A.6.1.1.6.2.6.1.3.1.2.1.2.4.1 - Transfer Rate Limit [Core]  <!-- UUID: 158d966f-bd51-4584-98fb-248164e201a3 -->
+
+The transfer Rate Limit parameters are:
 
 - `maxAmount`: 35,000,000 USDC
 - `slope`: 10,000,000 USDC per day
@@ -39024,7 +38957,7 @@ The address of the AccessControls contract is: `0x791D2a017532CfAD881c446e6bF93B
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.1.4 - ALM Rate Limits Contract [Core]  <!-- UUID: a6111874-7c68-4476-b282-20631378174a -->
 
-The address of the ALM Rate Limits contract is: `0xE9a78f34fe497e2186f81B8c014cd93B308BC62a`. The ALM Rate Limits contract enforces the rate limits on operations performed through the Controller contract.
+The address of the ALM Rate Limits contract is: `0xE9a78f34fe497e2186f81B8c014cd93B308BC62a`. The ALM Rate Limits contract enforces the Rate Limits on operations performed through the Controller contract.
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: 0eed3609-62a2-4c5b-ae5b-4f78212252ee -->
 
@@ -39048,117 +38981,125 @@ The address of the AccessControls contract on Base is: `0xBF79Eed65E43323893F604
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.2.4 - ALM Rate Limits Contract [Core]  <!-- UUID: 5fe6470a-a7d3-46d6-9c6a-0c6217b1a10e -->
 
-The address of the ALM Rate Limits contract on Base is: `0xd9E629588c48722E4c1bfcfb17829FecAf73839f`. The ALM Rate Limits contract enforces the rate limits on operations performed through the Controller contract.
+The address of the ALM Rate Limits contract on Base is: `0xd9E629588c48722E4c1bfcfb17829FecAf73839f`. The ALM Rate Limits contract enforces the Rate Limits on operations performed through the Controller contract.
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.2.5 - AdministeredAgent Contract [Core]  <!-- UUID: 2e9207c7-4fae-4bd7-a0b2-83c14e62825a -->
 
 The address of the AdministeredAgent contract on Base is: `0xFeC5e58eED607f240e73beA20F5b43c262bb61AB`. The AdministeredAgent holds the Allocator Role as specified in [A.2.2.10.1.1.1.2.2.3 - Allocator Role](e7a97395-ddd5-4ae8-874f-1bb3f247446a) and mediates relayer access to the Controller: the Relayer Multisigs are registered as its Actors, as specified in [A.2.2.10.1.1.1.2.2.4 - Actor](636a39e4-5908-4fee-bae8-e0b11e0d9c55), and submit operations through it, while the Freezer Multisig is registered as a Revoker, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e), authorized to remove a compromised Actor.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2 - RateLimits [Core]  <!-- UUID: cec50748-c32f-4496-8e8d-d4a38dbb0e63 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2 - Rate Limits [Core]  <!-- UUID: cec50748-c32f-4496-8e8d-d4a38dbb0e63 -->
 
-The documents herein list the rate limits for the Osero Liquidity Layer Diamond PAU.
+The documents herein list the controller-wide Rate Limit IDs and Rate Limits for the Osero Liquidity Layer on each blockchain.
 
 ###### A.6.1.1.7.2.6.1.2.1.1.2.1 - Diamond PAU Rate Limit IDs [Core]  <!-- UUID: eeaa3936-6129-4af5-89a1-0a3c56c175aa -->
 
-The documents herein list the controller-wide `RateLimitID`(s) for the Osero Diamond PAU on Ethereum Mainnet. Instance-specific `RateLimitID`(s) are specified in each Instance Configuration Document.
+The documents herein list the controller-wide Rate Limit IDs for the Osero Diamond PAU on each blockchain. Instance-specific Rate Limit IDs are specified in each Instance Configuration Document.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.1 - USDS Mint RateLimitID [Core]  <!-- UUID: faa9b57b-a127-433d-9330-b52f9c455108 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1 - Ethereum Mainnet [Core]  <!-- UUID: 1323d156-7454-4d0c-bb0d-d37acebcc6cd -->
 
-The LIMIT_USDS_MINT RateLimitID is: `0xcb0537d5e5dba65a8edbac12555995860e5b8e1b70996011edb1ca8173e56d3c`.
+The documents herein list the controller-wide Rate Limit IDs for the Osero Diamond PAU on Ethereum Mainnet.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.2 - USDS Burn RateLimitID [Core]  <!-- UUID: 6546d1fc-06dc-4169-aca1-f3c1e6b1c71f -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.1 - USDS Mint Rate Limit ID [Core]  <!-- UUID: faa9b57b-a127-433d-9330-b52f9c455108 -->
 
-The LIMIT_USDS_BURN RateLimitID is: `0x844d35ae585cfdeed0a77b7724286a1d4b5718bf8663d85e55396062b1cbe38c`.
+The `LIMIT_USDS_MINT` Rate Limit ID is: `0xcb0537d5e5dba65a8edbac12555995860e5b8e1b70996011edb1ca8173e56d3c`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.3 - USDS To USDC Swap RateLimitID [Core]  <!-- UUID: e261486a-c8e4-4399-b48f-0273f78bf6ad -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.2 - USDS Burn Rate Limit ID [Core]  <!-- UUID: 6546d1fc-06dc-4169-aca1-f3c1e6b1c71f -->
 
-The LIMIT_USDS_TO_USDC RateLimitID is: `0x00d4cb8ac2838f11d95b0136a919a13b994f920024aba35eee16dc433c65851c`.
+The `LIMIT_USDS_BURN` Rate Limit ID is: `0x844d35ae585cfdeed0a77b7724286a1d4b5718bf8663d85e55396062b1cbe38c`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.4 - USDC To USDS Swap RateLimitID [Core]  <!-- UUID: f4ff37ef-da62-4a2a-9bcd-fc1990ab7bd3 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.3 - USDS To USDC Swap Rate Limit ID [Core]  <!-- UUID: e261486a-c8e4-4399-b48f-0273f78bf6ad -->
 
-The LIMIT_USDC_TO_USDS RateLimitID is: `0x87835797fec2ad9575bc1a7035e3c27b8a8b7db2c3d7118513baf081b3af06b3`.
+The `LIMIT_USDS_TO_USDC` Rate Limit ID is: `0x00d4cb8ac2838f11d95b0136a919a13b994f920024aba35eee16dc433c65851c`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.5 - USDC To CCTP RateLimitID [Core]  <!-- UUID: af429256-0e8e-4ecc-80e0-a833eefa2ef4 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.4 - USDC To USDS Swap Rate Limit ID [Core]  <!-- UUID: f4ff37ef-da62-4a2a-9bcd-fc1990ab7bd3 -->
 
-The LIMIT_USDC_TO_CCTP RateLimitID, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+The `LIMIT_USDC_TO_USDS` Rate Limit ID is: `0x87835797fec2ad9575bc1a7035e3c27b8a8b7db2c3d7118513baf081b3af06b3`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.6 - USDC To Base RateLimitID [Core]  <!-- UUID: 5d1838c0-7068-4fbb-9bd0-1228e4083609 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.5 - USDC To CCTP Rate Limit ID [Core]  <!-- UUID: af429256-0e8e-4ecc-80e0-a833eefa2ef4 -->
 
-The LIMIT_USDC_TO_DOMAIN RateLimitID for the Base domain is: `0xbab34b58275e6736d9a866c36a2d88d671ed8b627228e6bd17efb1b076a59881`.
+The `LIMIT_USDC_TO_CCTP` Rate Limit ID, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.7 - USDS Transfer To Test NFAT Facility ALM Proxy Rate Limit ID [Core]  <!-- UUID: d9959b27-347c-4dbc-9000-9c889cdcd5a3 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.6 - USDC To Base Rate Limit ID [Core]  <!-- UUID: 5d1838c0-7068-4fbb-9bd0-1228e4083609 -->
+
+The `LIMIT_USDC_TO_DOMAIN` Rate Limit ID for the Base domain is: `0xbab34b58275e6736d9a866c36a2d88d671ed8b627228e6bd17efb1b076a59881`.
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.7 - USDS Transfer To Test NFAT Facility ALM Proxy Rate Limit ID [Core]  <!-- UUID: d9959b27-347c-4dbc-9000-9c889cdcd5a3 -->
 
 The `LIMIT_ASSET_TRANSFER` Rate Limit ID for USDS transfers to the ALM Proxy of the Test NFAT Facility Diamond PAU is: `0xdc1d794c3b887903c7ddbbd9993389bb07143e4becb9aa609297dc205c77505d`.
 
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.2 - Base [Core]  <!-- UUID: eace0310-373f-45f3-9007-2dbf36d79cb2 -->
+
+The documents herein list the controller-wide Rate Limit IDs for the Osero Diamond PAU on Base.
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.2.1 - USDC To CCTP Rate Limit ID [Core]  <!-- UUID: 507747f6-2bd2-4fe9-b43f-f7e629d6477f -->
+
+The `LIMIT_USDC_TO_CCTP` Rate Limit ID on Base, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.2.2 - USDC To Ethereum Mainnet Rate Limit ID [Core]  <!-- UUID: 366ca8be-8620-4688-b4e6-81843fce89dc -->
+
+The `LIMIT_USDC_TO_DOMAIN` Rate Limit ID on Base for the Ethereum Mainnet domain is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
+
 ###### A.6.1.1.7.2.6.1.2.1.1.2.2 - Diamond PAU Rate Limits [Core]  <!-- UUID: 325731dc-5e89-4a8a-9d64-91b203febf48 -->
 
-The documents herein list the controller-wide rate limits for the Osero Diamond PAU on Ethereum Mainnet. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a Prime Spell or via a cBEAM. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide Rate Limits for the Osero Diamond PAU on each blockchain. Instance-specific Rate Limits are specified in each Instance Configuration Document. These values are set via a Prime Spell or via a cBEAM. The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.1 - USDS Mint Maximum [Core]  <!-- UUID: c6456279-0dab-4517-aad9-46d9e8d4aede -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1 - Ethereum Mainnet [Core]  <!-- UUID: e5f9f2ff-ae18-4dd2-b524-09171b6f9289 -->
+
+The documents herein list the controller-wide Rate Limits for the Osero Diamond PAU on Ethereum Mainnet. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960).
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.1 - USDS Mint Maximum [Core]  <!-- UUID: c6456279-0dab-4517-aad9-46d9e8d4aede -->
 
 The maximum amount of USDS that can be minted by the Osero Diamond PAU (`LIMIT_USDS_MINT`) is specified in the document herein.
 - `maxAmount`: 50,000,000 USDS
 - `slope`: 50,000,000 USDS per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.2 - USDS Burn Maximum [Core]  <!-- UUID: eafa2031-9560-4b23-aa7a-f4ee62097438 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.2 - USDS Burn Maximum [Core]  <!-- UUID: eafa2031-9560-4b23-aa7a-f4ee62097438 -->
 
 The maximum amount of USDS that can be burned by the Osero Diamond PAU (`LIMIT_USDS_BURN`) is specified in the document herein.
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.3 - USDS To USDC Swap Maximum [Core]  <!-- UUID: 212d38a8-7496-4d49-bab6-90c67e411381 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.3 - USDS To USDC Swap Maximum [Core]  <!-- UUID: 212d38a8-7496-4d49-bab6-90c67e411381 -->
 
 The maximum amount that can be swapped from USDS to USDC by the Osero Diamond PAU (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
 - `maxAmount`: 50,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.4 - USDC To USDS Swap Maximum [Core]  <!-- UUID: 6e6e09e0-d2dc-43fb-b4c3-2105632ff1ea -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.4 - USDC To USDS Swap Maximum [Core]  <!-- UUID: 6e6e09e0-d2dc-43fb-b4c3-2105632ff1ea -->
 
 The maximum amount that can be swapped from USDC to USDS by the Osero Diamond PAU (`LIMIT_USDC_TO_USDS`) is specified in the document herein.
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.5 - USDC To CCTP Maximum [Core]  <!-- UUID: c7188dd8-bee6-4b91-bcef-9f59e9013235 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.5 - USDC To CCTP Maximum [Core]  <!-- UUID: c7188dd8-bee6-4b91-bcef-9f59e9013235 -->
 
 The maximum amount of USDC that can be transferred through CCTP by the Osero Diamond PAU on Ethereum Mainnet (`LIMIT_USDC_TO_CCTP`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.6 - USDC To Base Maximum [Core]  <!-- UUID: d2127532-2566-461a-b580-ae4b3f161359 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.6 - USDC To Base Maximum [Core]  <!-- UUID: d2127532-2566-461a-b580-ae4b3f161359 -->
 
 The maximum amount of USDC that can be transferred to Base by the Osero Diamond PAU on Ethereum Mainnet (`LIMIT_USDC_TO_DOMAIN`, for the Base domain) is specified in the document herein.
 
 - `maxAmount`: 25,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.7 - USDS Transfer To Test NFAT Facility ALM Proxy Maximum [Core]  <!-- UUID: 59f0accf-aff4-4780-808c-8e2aa7c952db -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.7 - USDS Transfer To Test NFAT Facility ALM Proxy Maximum [Core]  <!-- UUID: 59f0accf-aff4-4780-808c-8e2aa7c952db -->
 
-The maximum amount of USDS that can be transferred to the ALM Proxy of the Test NFAT Facility Diamond PAU by the Osero Diamond PAU (`LIMIT_ASSET_TRANSFER`, for USDS and that ALM Proxy) is specified in the document herein. This rate limit applies to the USDS that funds the interest payments of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258). It does not change between the phases specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879).
+The maximum amount of USDS that can be transferred to the ALM Proxy of the Test NFAT Facility Diamond PAU by the Osero Diamond PAU (`LIMIT_ASSET_TRANSFER`, for USDS and that ALM Proxy) is specified in the document herein. This Rate Limit applies to the USDS that funds the interest payments of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258). It does not change between the phases specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879).
 
 - `maxAmount`: 1,000,000 USDS
 - `slope`: 1,000,000 USDS per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.3 - Base Diamond PAU Rate Limit IDs [Core]  <!-- UUID: eace0310-373f-45f3-9007-2dbf36d79cb2 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.2 - Base [Core]  <!-- UUID: 4eb04548-5aee-48e7-bf07-a850f99c684f -->
 
-The documents herein list the controller-wide `RateLimitID`(s) for the Osero Diamond PAU on Base. Instance-specific `RateLimitID`(s) are specified in each Instance Configuration Document.
+The documents herein list the controller-wide Rate Limits for the Osero Diamond PAU on Base. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67).
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.3.1 - Base USDC To CCTP RateLimitID [Core]  <!-- UUID: 507747f6-2bd2-4fe9-b43f-f7e629d6477f -->
-
-The LIMIT_USDC_TO_CCTP RateLimitID on Base, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
-
-###### A.6.1.1.7.2.6.1.2.1.1.2.3.2 - Base USDC To Ethereum Mainnet RateLimitID [Core]  <!-- UUID: 366ca8be-8620-4688-b4e6-81843fce89dc -->
-
-The LIMIT_USDC_TO_DOMAIN RateLimitID on Base for the Ethereum Mainnet domain is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
-
-###### A.6.1.1.7.2.6.1.2.1.1.2.4 - Base Diamond PAU Rate Limits [Core]  <!-- UUID: 4eb04548-5aee-48e7-bf07-a850f99c684f -->
-
-The documents herein list the controller-wide rate limits for the Osero Diamond PAU on Base. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a Prime Spell or via a cBEAM. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
-
-###### A.6.1.1.7.2.6.1.2.1.1.2.4.1 - Base USDC To CCTP Maximum [Core]  <!-- UUID: bdb12c94-feaf-4d8b-b7d6-dfa63ad8d9d3 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.2.1 - USDC To CCTP Maximum [Core]  <!-- UUID: bdb12c94-feaf-4d8b-b7d6-dfa63ad8d9d3 -->
 
 The maximum amount of USDC that can be transferred through CCTP by the Osero Diamond PAU on Base (`LIMIT_USDC_TO_CCTP`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.4.2 - Base USDC To Ethereum Mainnet Maximum [Core]  <!-- UUID: f4c2692c-515f-41d7-8327-f133d51c3ee5 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.2.2 - USDC To Ethereum Mainnet Maximum [Core]  <!-- UUID: f4c2692c-515f-41d7-8327-f133d51c3ee5 -->
 
 The maximum amount of USDC that can be transferred to Ethereum Mainnet by the Osero Diamond PAU on Base (`LIMIT_USDC_TO_DOMAIN`, for the Ethereum Mainnet domain) is specified in the document herein.
 
@@ -39299,7 +39240,7 @@ The documents herein define the protocol for routine ongoing management of the O
 
 ###### A.6.1.1.7.2.6.1.2.2.1.1 - Role Hierarchies And Permissions [Core]  <!-- UUID: aae0e1ba-4ed0-4484-9187-3e53f3695ae8 -->
 
-The roles and permissions of the Diamond PAU Instance are the Liquidity Layer roles defined in [A.2.2.10.1.1.1.2.2 - Liquidity Layer Role Definitions](2ae4b91a-6900-41e8-9718-32805b956550), managed by the AccessControls contract. For the Osero Liquidity Layer, the `DEFAULT_ADMIN_ROLE` is held by the Osero SubProxy on Ethereum Mainnet and by the Osero Executor on Base, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.1.2.1 - Osero Executor](b9b01ba6-426a-4fc4-a166-73ed8e7f8882). The Configurator also holds the `DEFAULT_ADMIN_ROLE` on both the AccessControls contract and the ALM Rate Limits contract, as specified in [A.2.2.10.1.1.1.2.3.1.5 - Configurator](5e1f82c7-bcd6-46f8-aec0-3e767e55a93c) for Ethereum Mainnet and [A.2.2.10.1.1.1.2.3.3.5 - Configurator](e5cf7362-7ea2-4a33-8373-565d56c7da67) for Base. On each network, the `CONTROLLER` role is held by the Controller contract, and the `ALLOCATOR_ROLE` by the AdministeredAgent contract, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.2.1.5 - AdministeredAgent Contract](0eed3609-62a2-4c5b-ae5b-4f78212252ee) for Ethereum Mainnet and [A.6.1.1.7.2.6.1.2.1.1.1.2.2.5 - AdministeredAgent Contract](2e9207c7-4fae-4bd7-a0b2-83c14e62825a) for Base. On each AdministeredAgent, the Osero Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.1 - Osero Relayer Multisig](1830fb80-a44b-4aaf-b72c-7c4997cb9486)) and the Core Operator Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.2 - Core Operator Relayer Multisig](f48b14c7-6dd1-4d10-b546-a604be45758c)) are registered as Actors, as specified in [A.2.2.10.1.1.1.2.2.4 - Actor](636a39e4-5908-4fee-bae8-e0b11e0d9c55). The Freezer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.3 - Freezer Multisig](51460bc2-f5fb-4302-912a-ed3e6943aae0)) is registered as a Revoker on each AdministeredAgent, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e).
+The roles and permissions of the Diamond PAU are the Liquidity Layer roles defined in [A.2.2.10.1.1.1.2.2 - Liquidity Layer Role Definitions](2ae4b91a-6900-41e8-9718-32805b956550), managed by the AccessControls contract. For the Osero Liquidity Layer, the `DEFAULT_ADMIN_ROLE` is held by the Osero SubProxy on Ethereum Mainnet and by the Osero Executor on Base, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.1.2.1 - Osero Executor](b9b01ba6-426a-4fc4-a166-73ed8e7f8882). The Configurator also holds the `DEFAULT_ADMIN_ROLE` on both the AccessControls contract and the ALM Rate Limits contract, as specified in [A.2.2.10.1.1.1.2.3.1.5 - Configurator](5e1f82c7-bcd6-46f8-aec0-3e767e55a93c) for Ethereum Mainnet and [A.2.2.10.1.1.1.2.3.3.5 - Configurator](e5cf7362-7ea2-4a33-8373-565d56c7da67) for Base. On each network, the `CONTROLLER` role is held by the Controller contract, and the `ALLOCATOR_ROLE` by the AdministeredAgent contract, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.2.1.5 - AdministeredAgent Contract](0eed3609-62a2-4c5b-ae5b-4f78212252ee) for Ethereum Mainnet and [A.6.1.1.7.2.6.1.2.1.1.1.2.2.5 - AdministeredAgent Contract](2e9207c7-4fae-4bd7-a0b2-83c14e62825a) for Base. On each AdministeredAgent, the Osero Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.1 - Osero Relayer Multisig](1830fb80-a44b-4aaf-b72c-7c4997cb9486)) and the Core Operator Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.2 - Core Operator Relayer Multisig](f48b14c7-6dd1-4d10-b546-a604be45758c)) are registered as Actors, as specified in [A.2.2.10.1.1.1.2.2.4 - Actor](636a39e4-5908-4fee-bae8-e0b11e0d9c55). The Freezer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.3 - Freezer Multisig](51460bc2-f5fb-4302-912a-ed3e6943aae0)) is registered as a Revoker on each AdministeredAgent, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e).
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2 - Controller Functions [Core]  <!-- UUID: 14aa9d85-4878-49b9-9cd7-d6a014bdecea -->
 
@@ -39315,7 +39256,7 @@ The Osero Liquidity Layer uses the USDS Facet ([A.2.2.10.1.1.1.2.3.1.2.22 - USDS
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.2 - Aave v3 Facet [Core]  <!-- UUID: f983e134-c97d-4e90-94d6-4cad14d0702f -->
 
-The Osero Liquidity Layer uses the Aave v3 Facet ([A.2.2.10.1.1.1.2.3.1.2.1 - Aave v3 Facet](c9ecd9c2-dd1b-426b-8e52-66a2b1892289)) to deposit into and withdraw from SparkLend USDS.
+The Osero Liquidity Layer has the Aave v3 Facet ([A.2.2.10.1.1.1.2.3.1.2.1 - Aave v3 Facet](c9ecd9c2-dd1b-426b-8e52-66a2b1892289)) enabled on its Ethereum Mainnet Controller. The only Instance that uses it, SparkLend USDS, has `Completed` Status, and its deposit Rate Limit is 0.
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.3 - ERC-4626 Facet [Core]  <!-- UUID: ff53173e-9c7a-4a31-baeb-185339d0780e -->
 
@@ -39323,7 +39264,7 @@ The Osero Liquidity Layer uses the ERC-4626 Facet ([A.2.2.10.1.1.1.2.3.1.2.7 - E
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.4 - PSM Facet [Core]  <!-- UUID: b762ae11-c8fa-465d-a8a0-4909257551dd -->
 
-The Osero Liquidity Layer uses the PSM Facet ([A.2.2.10.1.1.1.2.3.1.2.16 - PSM Facet](afa3da61-c32a-4efd-900b-16e1c262c842)) to swap between USDS and USDC via DAI, through the DAI-USDS migrator and the PSM. These swaps require the ALM Proxy to be whitelisted on the Lite PSM, as specified in [A.6.1.1.7.2.6.1.2.1.1.3.2 - Whitelisting Of ALM Proxy](817fabeb-fcd9-42f4-bcdb-863c67105ccf).
+The Osero Liquidity Layer uses the PSM Facet ([A.2.2.10.1.1.1.2.3.1.2.16 - PSM Facet](afa3da61-c32a-4efd-900b-16e1c262c842)) to swap between USDS and USDC via Dai, through the Dai-USDS migrator and the PSM. These swaps require the ALM Proxy to be whitelisted on the Lite PSM, as specified in [A.6.1.1.7.2.6.1.2.1.1.3.2 - Whitelisting Of ALM Proxy](817fabeb-fcd9-42f4-bcdb-863c67105ccf).
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.5 - CCTP Facet [Core]  <!-- UUID: 98a72f0a-52cf-429f-a3ab-9a44bda21fc2 -->
 
@@ -39351,7 +39292,7 @@ The Osero Liquidity Layer uses the ERC-4626 Facet ([A.2.2.10.1.1.1.2.3.3.2.2 - E
 
 ###### A.6.1.1.7.2.6.1.2.2.1.3 - Rate Limit Management [Core]  <!-- UUID: a0fca594-a7b9-45fa-9be1-a209d5341029 -->
 
-The rate limits of the Osero Liquidity Layer are managed as specified in [A.2.2.10.1.1.1.2.5.3 - Rate Limit Management](6f5bc654-a053-4b1f-9ada-6aa13d0a2109). The Osero-specific rate limit values are specified under the [A.6.1.1.7.2.6.1.2.1.1 - Osero Liquidity Layer Architecture](e8f3afd5-d1a8-4379-826c-2c3bcc365947) and in the Rate Limits document of each Instance Configuration Document.
+The Rate Limits of the Osero Liquidity Layer are managed as specified in [A.2.2.10.1.1.1.2.5.3 - Rate Limit Management](6f5bc654-a053-4b1f-9ada-6aa13d0a2109). The Osero-specific Rate Limit values are specified under the [A.6.1.1.7.2.6.1.2.1.1 - Osero Liquidity Layer Architecture](e8f3afd5-d1a8-4379-826c-2c3bcc365947) and in the Rate Limits document of each Instance Configuration Document.
 
 ###### A.6.1.1.7.2.6.1.2.2.1.4 - Instance Lifecycle Management [Core]  <!-- UUID: bbbb38cb-5a0d-4f5f-9361-33ebb954e4ca -->
 
@@ -39423,15 +39364,15 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: 3b6e99e5-8e18-4af7-bac6-3c2c90fbb864 -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b -->
+###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b -->
 
-The inflow RateLimitID is: `0xfc26a91cf7b79b531d45dcc431ee59e4f2504f51cb33e2b67960808a104c92ef`.
+The inflow Rate Limit ID is: `0xfc26a91cf7b79b531d45dcc431ee59e4f2504f51cb33e2b67960808a104c92ef`.
 
-###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: d79cd4a4-7c53-4891-9dd1-b757f763cb1e -->
+###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: d79cd4a4-7c53-4891-9dd1-b757f763cb1e -->
 
-The outflow RateLimitID is: `0xcab6bfa8f90f2360ea56d52b48e71b2b98ee14414a2fd578d01dcfeb41cf97ca`.
+The outflow Rate Limit ID is: `0xcab6bfa8f90f2360ea56d52b48e71b2b98ee14414a2fd578d01dcfeb41cf97ca`.
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4 - Rate Limits [Core]  <!-- UUID: cb293144-de0c-4bd8-9971-d96327b38ae9 -->
 
@@ -39439,21 +39380,21 @@ The current `maxAmount` and `slope` for this conduit's inflow/outflow are define
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4.1 - Deposit Rate Limit [Core]  <!-- UUID: cc2247bd-82cb-46af-a0eb-cf4bf253256c -->
 
-The deposit rate limit parameters are:
+The deposit Rate Limit parameters are:
 - `maxAmount`: 50,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4.1.1 - Deposit Rate Limit Default [Core]  <!-- UUID: 8b15128c-5b5e-4936-b835-eee711617d61 -->
 
-The default registered in [A.2.2.10.1.1.1.2.3.1.6 - BeamState](2e36bb4f-91db-4dca-bdb1-e4aa385b1129) via [A.2.2.10.1.1.1.2.4.1.3.3.5 - Add Init Rate Limits Function Call](bbdf1e6a-821b-43ec-aabf-e43a3bd6e113) for this Instance's inflow `RateLimitID` ([A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow RateLimitID](25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b)) is:
+The default registered in [A.2.2.10.1.1.1.2.3.1.6 - BeamState](2e36bb4f-91db-4dca-bdb1-e4aa385b1129) via [A.2.2.10.1.1.1.2.4.1.3.3.5 - Add Init Rate Limits Function Call](bbdf1e6a-821b-43ec-aabf-e43a3bd6e113) for this Instance's inflow Rate Limit ID ([A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow Rate Limit ID](25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b)) is:
 - `maxAmount`: 5,000,000 USDC
 - `slope`: 650,000 USDC per day
 
-A paired cBEAM may raise the live deposit rate limit's `maxAmount` or `slope` up to the higher of this registered default or the current value multiplied by `maxChange`, without a Spell, as specified in [A.2.2.10.1.1.1.2.4.1.1.2.1 - Max Change Definition](942d6607-b92c-4779-8012-ea3b259ebf2b) and [A.2.2.10.1.1.1.2.4 - PAS](989171ed-5424-42ee-83f4-199e1149699c). Each such raise may be made only after the `hop` interval set by [A.2.2.10.1.1.1.2.4.1.1.1.1 - Hop Definition](dc0e3a84-b542-4985-a41b-7ae2a3921cf3) has passed since the last raise to this rate limit.
+A paired cBEAM may raise the live deposit Rate Limit's `maxAmount` or `slope` up to the higher of this registered default or the current value multiplied by `maxChange`, without a Spell, as specified in [A.2.2.10.1.1.1.2.4.1.1.2.1 - Max Change Definition](942d6607-b92c-4779-8012-ea3b259ebf2b) and [A.2.2.10.1.1.1.2.4 - PAS](989171ed-5424-42ee-83f4-199e1149699c). Each such raise may be made only after the `hop` interval set by [A.2.2.10.1.1.1.2.4.1.1.1.1 - Hop Definition](dc0e3a84-b542-4985-a41b-7ae2a3921cf3) has passed since the last raise to this Rate Limit.
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: cf5305cb-703b-4e59-8cd8-e2f4a01f87e2 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 - `maxAmount`: Unlimited
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: a72d35e7-811b-4a38-b261-ab6bb6100058 -->
@@ -39636,7 +39577,7 @@ The `maxAmount` and `slope` for this Instance are defined in the subdocuments he
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.4.1 - Subscribe Rate Limit [Core]  <!-- UUID: 768c48fe-7f35-443e-8ab4-0e5644555069 -->
 
-The subscribe rate limit has the following values for each phase of the NFAT Pilot, as specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879):
+The subscribe Rate Limit has the following values for each phase of the NFAT Pilot, as specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879):
 
 | Phase | `maxAmount` | `slope` |
 | --- | --- | --- |
@@ -39648,13 +39589,13 @@ The subscribe rate limit has the following values for each phase of the NFAT Pil
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.4.2 - Withdraw Rate Limit [Core]  <!-- UUID: 3b5c74f9-f2aa-4643-a34e-02804569d8ed -->
 
-The withdraw rate limit parameter is:
+The withdraw Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.4.3 - Collect Rate Limit [Core]  <!-- UUID: 9cdc2778-f9e4-4f3e-a1bf-03d3f5463428 -->
 
-The collect rate limit parameter is:
+The collect Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
@@ -39728,15 +39669,15 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: 8e0fbaff-3fd6-430f-9517-c94d19a1110e -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 843f67fb-7df0-40cf-be78-3d407ff7181a -->
+###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 843f67fb-7df0-40cf-be78-3d407ff7181a -->
 
-The inflow RateLimitID is: `0x4530b5750e1bd4febbd736da62648a217afd5809f6d9f626fdae219ba97adf32`.
+The inflow Rate Limit ID is: `0x4530b5750e1bd4febbd736da62648a217afd5809f6d9f626fdae219ba97adf32`.
 
-###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: 60d0456a-b574-4efe-904d-4de94b0e5aa4 -->
+###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: 60d0456a-b574-4efe-904d-4de94b0e5aa4 -->
 
-The outflow RateLimitID is: `0x6962440fb603fec4e7a4a755188471e31b1701e8f60323358e62b6e0f0c596aa`.
+The outflow Rate Limit ID is: `0x6962440fb603fec4e7a4a755188471e31b1701e8f60323358e62b6e0f0c596aa`.
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.4 - Rate Limits [Core]  <!-- UUID: 12ead830-00ef-40ae-a520-db8495007efb -->
 
@@ -39744,14 +39685,14 @@ The current `maxAmount` and `slope` for this conduit's inflow/outflow are define
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.4.1 - Deposit Rate Limit [Core]  <!-- UUID: 60890000-c9ca-4079-b40a-4bfef616685c -->
 
-The deposit rate limit parameters are:
+The deposit Rate Limit parameters are:
 
 - `maxAmount`: 50,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: 261f9090-504c-4b60-97bf-e33668ac3183 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
@@ -39911,46 +39852,34 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: 7955432c-9f6e-428f-81ed-107a4f78981a -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 5a8c4661-e07f-4182-becc-ff724b7d16e9 -->
+###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 5a8c4661-e07f-4182-becc-ff724b7d16e9 -->
 
-The inflow RateLimitID is: `0x5534da2f28b3dd200cb0042c0876cd6e2beca93d3232c366ec077018c82da73d`.
+The inflow Rate Limit ID is: `0x5534da2f28b3dd200cb0042c0876cd6e2beca93d3232c366ec077018c82da73d`.
 
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: b9360d7a-7cd4-4019-909d-bd729334cd5c -->
+###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: b9360d7a-7cd4-4019-909d-bd729334cd5c -->
 
-The outflow RateLimitID is: `0xf9ac1455c7ba8e0bacb7a3eca4a2cf412eda3cbc0f6aa1b071d73b37d49925d8`.
+The outflow Rate Limit ID is: `0xf9ac1455c7ba8e0bacb7a3eca4a2cf412eda3cbc0f6aa1b071d73b37d49925d8`.
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.4 - Rate Limits [Core]  <!-- UUID: d0d163d7-b9d3-4e7d-9371-0a8c48bf2d9f -->
 
-The current `maxAmount` and `slope` for this conduit's inflow/outflow are defined in the subdocuments herein. These values are set via a cBEAM, as specified in [A.6.1.1.7.2.6.1.2.1.1.2.2 - Diamond PAU Rate Limits](325731dc-5e89-4a8a-9d64-91b203febf48).
+The current `maxAmount` and `slope` for this conduit's inflow/outflow are defined in the subdocuments herein. These values are set via a cBEAM, as specified in [A.6.1.1.7.2.6.1.2.1.1.2.2.1 - Ethereum Mainnet](e5f9f2ff-ae18-4dd2-b524-09171b6f9289).
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.4.1 - Deposit Rate Limit [Core]  <!-- UUID: e3b12e29-eb67-40be-8cac-85913eff958c -->
 
-The deposit rate limit parameters are:
-- `maxAmount`: 50,000,000 USDS
-- `slope`: 50,000,000 USDS per day
+The deposit Rate Limit parameters are:
+- `maxAmount`: 0
+- `slope`: 0
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: b021fcff-b1e3-456d-a1e6-f14604784100 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 - `maxAmount`: Unlimited
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: 9781b3b4-bc78-49e6-9f4d-8da869ee113f -->
 
 The documents herein contain specific off-chain parameters for this Instance.
-
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.5.1 - Max Slippage [Core]  <!-- UUID: b650660f-a579-42ce-bc7e-6f6046d9a7b4 -->
-
-The `maxSlippage` for this Instance is 0.01%.
-
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.5.2 - Maximum Exposure [Core]  <!-- UUID: 7baff09a-9aae-4abc-9643-dcb20940fe4d -->
-
-The Maximum Exposure for this Instance is 100,000,000 USDS.
-
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.5.3 - Capital Ratio Requirement [Core]  <!-- UUID: 771b1a44-5bb6-4c9b-92de-e45485c5a11f -->
-
-The Capital Ratio Requirement for this Instance, as specified in [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9), is 5%.
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.3 - Instance-specific Operational Processes [Core]  <!-- UUID: ff10e260-7465-4dd0-a1c3-899a66f3bbcb -->
 

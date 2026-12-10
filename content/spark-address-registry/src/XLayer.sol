@@ -46,13 +46,13 @@ library XLayer {
     address internal constant UNISWAP_V4_FACET     = 0x5d694339037c551D71825bf9B812D4350972369e;  // diamond-pau/UniswapV4Facet.sol@cbf71b2 (v1.14.0)
 
     /******************************************************************************************************************/
-    /*** Spark Liquidity Layer addresses                                                                            ***/
+    /*** SPUSDT Spark Liquidity Layer addresses                                                                     ***/
     /******************************************************************************************************************/
 
-    address internal constant ALM_CONTROLLER      = 0xf9187C99Ee842beABE8e2e346d958315BFc9331f;  // spark-alm-controller/ForeignController.sol@984ec54 (v1.10.0)
-    address internal constant ALM_PROXY           = 0x83A914C361bB729EB6BEBC8C7bA993667A0E6Df8;  // spark-alm-controller/ALMProxy.sol@984ec54 (v1.10.0)
-    address internal constant ALM_PROXY_FREEZABLE = 0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94;  // diamond-pau/ALMProxyFreezable.sol@a84fe96 (v1.12.0)
-    address internal constant ALM_RATE_LIMITS     = 0x7F7E2286983994c4403Cf2B86758cE0e7bA666a8;  // spark-alm-controller/RateLimits.sol@984ec54 (v1.10.0)
+    address internal constant SPUSDT_ALM_CONTROLLER      = 0xf9187C99Ee842beABE8e2e346d958315BFc9331f;  // spark-alm-controller/ForeignController.sol@984ec54 (v1.10.0)
+    address internal constant SPUSDT_ALM_PROXY           = 0x83A914C361bB729EB6BEBC8C7bA993667A0E6Df8;  // spark-alm-controller/ALMProxy.sol@984ec54 (v1.10.0)
+    address internal constant SPUSDT_ALM_PROXY_FREEZABLE = 0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94;  // diamond-pau/ALMProxyFreezable.sol@a84fe96 (v1.12.0)
+    address internal constant SPUSDT_ALM_RATE_LIMITS     = 0x7F7E2286983994c4403Cf2B86758cE0e7bA666a8;  // spark-alm-controller/RateLimits.sol@984ec54 (v1.10.0)
 
     /******************************************************************************************************************/
     /*** Spark Vault V2 addresses                                                                                   ***/
@@ -107,8 +107,10 @@ library XLayer {
     /******************************************************************************************************************/
 
     // Operational Multisigs
-    address internal constant ALM_RELAYER_MULTISIG = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
-    address internal constant PAU_GRANTOR_MULTISIG = 0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514;
+    address internal constant ALM_RELAYER_MULTISIG     = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
+    address internal constant MORPHO_CURATOR_MULTISIG  = 0x0f963A8A8c01042B69054e787E5763ABbB0646A3;
+    address internal constant MORPHO_SENTINEL_MULTISIG = 0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2;
+    address internal constant PAU_GRANTOR_MULTISIG     = 0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514;
 
     // Administered Agents Multisigs
     address internal constant SPARK_LOW_THRESHOLD_MULTISIG    = 0xeC7edCD85460018BA71823076343Cd8D1721972b;
@@ -117,6 +119,12 @@ library XLayer {
     // Emergency Multisigs
     address internal constant ALM_BACKSTOP_RELAYER_MULTISIG = 0x9330edE0Fc6E3E0D47Ebf3C145efd569796aC7F5;
     address internal constant ALM_FREEZER_MULTISIG          = 0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431;
+
+    /******************************************************************************************************************/
+    /*** Morpho Vault addresses                                                                                     ***/
+    /******************************************************************************************************************/
+
+    address internal constant MORPHO_VAULT_V2_USDC = 0xDb6C283f8026a2D1D69b90464011baFB0A1090F4;
 
     /*******************************************************************************************************************
 
@@ -135,6 +143,9 @@ library XLayer {
     address internal constant SOTER_GRANTOR_MULTISIG = 0x97EC6398e5dD047BA3223cFC017bFC6436Ac3Fe7;
     address internal constant SOTER_REVOKER_MULTISIG = 0x747BF29B189e2a070a921Af7Cf65681E3d5F5967;
 
+    // Morpho Multisigs
+    address internal constant SOTER_MORPHO_SENTINEL_MULTISIG = 0xf5748bBeFa17505b2F7222B23ae11584932C908B;
+
     /******************************************************************************************************************/
     /*** Token addresses                                                                                            ***/
     /******************************************************************************************************************/
@@ -143,5 +154,23 @@ library XLayer {
     address internal constant USDG      = 0x4ae46a509F6b1D9056937BA4500cb143933D2dc8;
     address internal constant USDT0     = 0x779Ded0c9e1022225f8E0630b35a9b54bE713736;
     address internal constant USDT0_OFT = 0x94BCCa6bdfd6A61817Ab0E960bFedE4984505554;
+    address internal constant XBTC      = 0xb7C00000bcDEeF966b20B3D884B98E64d2b06b4f;
+
+    /******************************************************************************************************************/
+    /*** Morpho addresses                                                                                           ***/
+    /******************************************************************************************************************/
+
+    address internal constant MORPHO             = 0xeb00C490E888286357dC5B0a35D37D9260D11Ab5;
+    address internal constant MORPHO_DEFAULT_IRM = 0x5688FF1aBC4089cB69dC0F56727E696A49D77E24;
+
+    address internal constant MORPHO_SPUSDC_USDC_ORACLE  = 0xDe060edE08aDf62E923ef5861dBA115520980a5D;
+    address internal constant MORPHO_SPUSDT_USDT0_ORACLE = 0x61F1730e7A432A3207B2f9CfBe93c9d04137946a;
+    address internal constant MORPHO_XBTC_USDC_ORACLE    = 0x0ADB0ed5404025f4542ffB1c1Ef2693a27b727F6;
+
+    address internal constant MORPHO_VAULT_V2_USDC_ADAPTER = 0x85FF182e263c1EbeE4dbd7FF021484fdf69fEAa1;
+
+    address internal constant MORPHO_VAULT_V2_FACTORY             = 0x63D6eAc0d16D57dd131D9023ADb060277d3237d7;
+    address internal constant MORPHO_MARKET_V1_ADAPTER_V2_FACTORY = 0xDD0FC0c74bd89A9C6623202473E75CbF472b33A4;
+    address internal constant MORPHO_VAULT_V2_ADAPTER_REGISTRY    = 0xe9F2A824Eb33B97D0F7b3266A569d71342104829;
 
 }
