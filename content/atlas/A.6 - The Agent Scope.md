@@ -2331,8 +2331,7 @@ The maximum amount of USDC that can be deposited into the PSM (`LIMIT_PSM_DEPOSI
 
 The maximum amount of USDC that can be withdrawn from the PSM (`LIMIT_PSM_WITHDRAW_USDC`) is specified in the document herein.
 
-- `maxAmount`: 50,000,000 USDC
-- `slope`: 50,000,000 USDC per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2.3 - Base USDS Deposit Maximum [Core]  <!-- UUID: 38d0e2c3-3702-4906-b230-66a152dd998d -->
 
@@ -2391,8 +2390,7 @@ The maximum amount of USDC that can be deposited into the PSM (`LIMIT_PSM_DEPOSI
 
 The maximum amount of USDC that can be withdrawn from the PSM (`LIMIT_PSM_WITHDRAW_USDC`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Spark Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Spark Artifact.
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.3.3 - Arbitrum USDS Deposit Maximum [Core]  <!-- UUID: ddf6a5b7-5c41-4c80-8ad9-0222ef558fb4 -->
 
@@ -2427,6 +2425,13 @@ The maximum amount of USDT that can be sent to the Arbitrum ALM Proxy (`LIMIT_US
 
 - `maxAmount` (USDT): 5,000,000
 - `slope` (USDT/ day): 50,000,000
+
+###### A.6.1.1.1.2.6.1.2.1.1.3.3.8 - USDC Arbitrum ALM Proxy Maximum [Core]  <!-- UUID: f276868c-a73b-414f-8af2-908f222e7a51 -->
+
+The maximum amount of USDC that can be sent to the Arbitrum ALM Proxy (`LIMIT_USDC_TO_DOMAIN`, hashed with Arbitrum domain) is specified in the document herein.
+
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.4 - Unichain [Core]  <!-- UUID: 40eb29f0-9d83-4c83-ae68-ea46b9f1bcac -->
 
@@ -2697,8 +2702,8 @@ The aggregate CCTP limit is specified in the document herein.
 
 The maximum amount of USDC that can be bridged from the Arbitrum ALM Proxy to the Ethereum ALM Proxy through CCTP v2 is specified in the document herein.
 
-- `maxAmount`: 5,000,000 USDC
-- `slope`: 50,000,000 USDC per day
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2 - Base [Core]  <!-- UUID: 88c9fce7-e442-44f5-b2cc-aec37a1f7b33 -->
 
@@ -6113,10 +6118,9 @@ The inflow rate limit parameters are:
 
 ###### A.6.1.1.1.2.6.1.3.1.6.1.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 7b1bcd5c-8af6-46bd-8fb0-cbac22bae80a -->
 
-The outflow rate limit parameters are:
+The outflow rate limit parameter is:
 
-- `maxAmount`: 50,000,000 PYUSD/USDS
-- `slope`: 200,000,000 PYUSD/USDS per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.1.6.1.2.4.3 - Swap Rate Limit [Core]  <!-- UUID: 1a2ba197-1389-4cdd-8e55-ca950ecacdca -->
 
@@ -6220,10 +6224,9 @@ The inflow rate limit parameters are:
 
 ###### A.6.1.1.1.2.6.1.3.1.6.2.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 2a7d1855-feb9-4a16-b726-144f52c89dd3 -->
 
-The outflow rate limit parameters are:
+The outflow rate limit parameter is:
 
-- `maxAmount`: 50,000,000 USDT/USDS
-- `slope`: 200,000,000 USDT/USDS per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.1.6.2.2.4.3 - Swap Rate Limit [Core]  <!-- UUID: 18355afe-c656-47a5-8867-206263d8cb09 -->
 
@@ -7961,7 +7964,7 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.2.2.1 - Token Address [Core]  <!-- UUID: 31702dfa-64ab-4b3e-9ef3-0f5403006ce9 -->
 
-`TBD`
+`0x79fa5824C20a769639d5F80A0B16ad29fF226Dfc`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: f41390de-d549-4f63-9b22-0db255c6d57a -->
 
@@ -8005,7 +8008,7 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.1.4 - Taker [Core]  <!-- UUID: d2d11827-5821-4e7e-84a0-8107288bd1d9 -->
 
-`TBD`
+`0x9531B24c0029ec1C87579e24c7f622028614AbFC`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2 - Risk Parameters Current Configuration [Core]  <!-- UUID: c097080e-a76b-4b7d-acef-a66b76ee2ac7 -->
 
@@ -8026,11 +8029,11 @@ The specific RateLimitID(s) for this conduit's take and transfer operations are 
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.2.1 - Take Rate Limit ID [Core]  <!-- UUID: be4cbc1a-67fe-4063-8bfd-dbdfd1d22e4c -->
 
-The Take RateLimitID is: `TBD`
+The Take RateLimitID is: `0x90d8c4ad8d18e511cd1daa5c08295e3db6326b1df3bc537da315cc34ded1041e`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.2.2 - Transfer Rate Limit ID [Core]  <!-- UUID: e9970fa8-722b-421c-974f-91d09d8f79a1 -->
 
-The Transfer RateLimitID is: `TBD`
+The Transfer RateLimitID is: `0x5236f8798c49bab7d26038c5a2caa24069e13a662c0fe7347b78ecf245b1e616`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.3 - Rate Limits [Core]  <!-- UUID: fc22fa93-c68b-4dc6-85ac-1724de9c677e -->
 
@@ -13774,7 +13777,7 @@ The current parameters for Spark Savings USDG on X Layer are:
 
 - Default admin role: 0xCF5af6F53ceC74B791cb4182aC778ca9CD323510
 - Setter role: 0x79b4055Eda153f739B5EA63C9B647c1a095059f5
-- Taker role: `TBD`
+- Taker role: 0x9531B24c0029ec1C87579e24c7f622028614AbFC
 - Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 6%
@@ -14223,8 +14226,8 @@ The aggregate CCTP rate limit parameter is:
 
 The CCTP To X Layer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDC
-- `slope`: 250,000,000 USDC per day
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
 
 ###### A.6.1.1.1.3.5.4.1.2.5.3 - sUSDC Deposit Rate Limit [Core]  <!-- UUID: 0994224d-171f-463d-99f7-7db0abded6bc -->
 
@@ -14392,19 +14395,19 @@ The documents herein define the addresses of the X Layer Spark Savings USDG Diam
 
 ###### A.6.1.1.1.3.5.4.3.1.1.1 - Controller Contract [Core]  <!-- UUID: cad73ef2-a371-4b87-a7a6-044e2223419e -->
 
-`TBD`
+`0xA72BD04B19c5Ea96a1A6ee9A8b1680604DcD251b`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.2 - ALM Proxy Contract [Core]  <!-- UUID: 7d1b7231-d29a-4f01-bcbe-334d393c3472 -->
 
-`TBD`
+`0x9531B24c0029ec1C87579e24c7f622028614AbFC`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.3 - AccessControls Contract [Core]  <!-- UUID: eca4ec94-f07a-4291-877e-15e543a1a958 -->
 
-`TBD`
+`0xd568f50D2bd433dfEDf5A430B1b2F6077600eD53`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.4 - RateLimits Contract [Core]  <!-- UUID: ae4fe70d-9112-4c3b-9042-c9d24711bb38 -->
 
-`TBD`
+`0x694504EBcabc62dDa57Ed0feC83a6195C55d94EC`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: f971973d-f6f5-4c5c-834b-29a2699821ee -->
 
@@ -14452,6 +14455,124 @@ The documents herein specify the custody and transfers of the X Layer Spark Savi
 The Spark Savings USDG Diamond PAU holds X Layer USDG only. USDG moves only between the Spark Savings USDG vault and the Diamond PAU's ALM Proxy. Only the vault take and USDG transfer to the vault rate limit keys are configured.
 
 ###### A.6.1.1.1.3.5.4.3.1.5 - Emergency Protocol [Core]  <!-- UUID: ee7a68b6-3d16-4def-9cf9-e33ea6377783 -->
+
+A revoker may call `removeActor(actor)` on the spUSDC PAU Administered Agent. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both.
+
+###### A.6.1.1.1.3.5.4.3.2 - Spark Savings USDC Diamond PAU [Core]  <!-- UUID: 4fdd5e98-e597-4b65-acbe-e8357d6ccf2c -->
+
+The documents herein specify the Spark Savings USDC Diamond PAU on X Layer.
+
+###### A.6.1.1.1.3.5.4.3.2.1 - Contract Addresses [Core]  <!-- UUID: 00038b0c-505f-4f09-81d7-6b26e3188982 -->
+
+The documents herein define the addresses of the X Layer Spark Savings USDC Diamond PAU contracts.
+
+###### A.6.1.1.1.3.5.4.3.2.1.1 - Controller Contract [Core]  <!-- UUID: e16722df-5e08-4c5a-87d7-449c2d1921d9 -->
+
+`0x8d19d306cA6075f74B26B150383379aedB0250f6`
+
+###### A.6.1.1.1.3.5.4.3.2.1.2 - ALM Proxy Contract [Core]  <!-- UUID: f6cd8c76-9b91-4e17-a4be-2abebe1d484c -->
+
+`0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667`
+
+###### A.6.1.1.1.3.5.4.3.2.1.3 - AccessControls Contract [Core]  <!-- UUID: 80c948b0-65dc-4ec4-9689-5832ea8af970 -->
+
+`0x30271Ae5d90B34f0f8BAA840AaE63a7DBF347e84`
+
+###### A.6.1.1.1.3.5.4.3.2.1.4 - RateLimits Contract [Core]  <!-- UUID: 63f903ae-f6e4-4c95-b6d3-7217a6026e76 -->
+
+`0xBC3Ea763532aA0dec71449414b85ca66c6dD63e2`
+
+###### A.6.1.1.1.3.5.4.3.2.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: 87bf4ffb-c83b-44fd-838e-07f3c99d2301 -->
+
+`0x79b4055Eda153f739B5EA63C9B647c1a095059f5`
+
+###### A.6.1.1.1.3.5.4.3.2.1.6 - Spark Beacon Contract [Core]  <!-- UUID: f89ac5db-4f2a-4bac-ba1f-d90766f32ada -->
+
+`0x5612697F3F8c393A860ac0C9cf5b315c248cB0a0`
+
+###### A.6.1.1.1.3.5.4.3.2.2 - Roles and Permissions [Core]  <!-- UUID: 58ad4d8a-e9fb-4f58-b2ee-ca3f0e41eeb9 -->
+
+The documents herein define the X Layer Spark Savings USDC Diamond PAU roles and permissions.
+
+###### A.6.1.1.1.3.5.4.3.2.2.1 - Diamond PAU Roles [Core]  <!-- UUID: ee36c126-558b-4571-ac52-09db30d45568 -->
+
+The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Spark Beacon and the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The spUSDC PAU Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls` and `SETTER_ROLE` on spUSDC. The ALM Proxy holds `TAKER_ROLE` on spUSDC.
+
+###### A.6.1.1.1.3.5.4.3.2.2.2 - AdministeredAgent Roles [Core]  <!-- UUID: d861d062-aa11-4325-a73b-8470224d4b4b -->
+
+The spUSDC PAU Administered Agent's roles are:
+
+- Admin: X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`).
+- Actors: Spark planner hot wallet (`0x062cE42caE04c51D04E77e3D64cc8953a2296FfE`) and ALM Relayer Multisig (`0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB`).
+- Revoker: ALM Freezer Multisig (`0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431`).
+- Grantor: PAU Grantor Multisig (`0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514`).
+
+###### A.6.1.1.1.3.5.4.3.2.3 - Diamond PAU Controller Functions [Core]  <!-- UUID: 1efba74a-7611-4aed-a37d-02f205c034ef -->
+
+The Facets used by the Spark Savings USDC Diamond PAU on X Layer are specified in the documents herein. The Controller obtains these integrations from the X Layer Spark Beacon.
+
+###### A.6.1.1.1.3.5.4.3.2.3.1 - Spark Vault Facet [Core]  <!-- UUID: 2b59c476-d71b-4f28-8b87-39f7adcda20f -->
+
+The Spark Savings USDC Diamond PAU uses the Spark Vault Facet (`SPARK_VAULT_FACET`) to take USDC from the Spark Savings USDC vault. Its address on X Layer is `0x3a35fF0B4D6375f8F3692562d378C1e5Ed482053`.
+
+###### A.6.1.1.1.3.5.4.3.2.3.2 - Transfer Asset Facet [Core]  <!-- UUID: 3d10ea23-8416-4c72-bed6-5b478c113fdc -->
+
+The Spark Savings USDC Diamond PAU uses the Transfer Asset Facet (`TRANSFER_ASSET_FACET`) to transfer USDC from its ALM Proxy to the Spark Savings USDC vault. Its address on X Layer is `0xF0830c3B800a36ff3F3E9229e0443CD5b7779e0D`.
+
+###### A.6.1.1.1.3.5.4.3.2.3.3 - CCTP Facet [Core]  <!-- UUID: 2638f9c2-9210-49da-a392-2b16845a9776 -->
+
+The Spark Savings USDC Diamond PAU uses the CCTP Facet (`CCTP_FACET`) to bridge USDC cross-chain through Circle's Cross-Chain Transfer Protocol (CCTP). Its address on X Layer is `0x4a966353B421dF6ddd08E432A1E55B884Cb92D4E`.
+
+###### A.6.1.1.1.3.5.4.3.2.3.4 - ERC-4626 Facet [Core]  <!-- UUID: 01785624-c183-4d2a-92e6-6b02e7362dc0 -->
+
+The Spark Savings USDC Diamond PAU uses the ERC-4626 Facet (`ERC4626_FACET`) to deposit USDC into the Spark-curated Morpho USDC vault and withdraw USDC from the vault. Its address on X Layer is `0x3fC45da74c30644172620520F6bAf6783aec11F2`.
+
+###### A.6.1.1.1.3.5.4.3.2.4 - Rate Limit IDs [Core]  <!-- UUID: 8ecd0278-daff-4211-96d7-b3d75bfe7c0c -->
+
+The rate limit IDs for the X Layer Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.3.2.4.1 - Aggregate CCTP Rate Limit ID [Core]  <!-- UUID: 98fd447a-708a-480f-a65a-05ed6e30694f -->
+
+The Aggregate CCTP RateLimitID (`cctp_toCCTPRateLimitKey()`) is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+
+###### A.6.1.1.1.3.5.4.3.2.4.2 - CCTP To Ethereum Rate Limit ID [Core]  <!-- UUID: 6708cadd-2db2-4bfe-940d-d5252a21af78 -->
+
+The CCTP To Ethereum RateLimitID (`cctp_getToDomainRateLimitKey(0)`, Circle domain 0) is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
+
+###### A.6.1.1.1.3.5.4.3.2.5 - Rate Limits [Core]  <!-- UUID: 57065b61-1c35-48c8-87ca-827dc58766fe -->
+
+The rate limits for the X Layer Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.3.2.5.1 - Aggregate CCTP Rate Limit [Core]  <!-- UUID: d2dca2b3-2ba7-4ee5-b47c-ca7ccb1bfd66 -->
+
+The aggregate CCTP rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.3.2.5.2 - CCTP To Ethereum Rate Limit [Core]  <!-- UUID: 7a3d8df1-e3b1-4a4b-9e7b-afd3d1f1b9c6 -->
+
+The CCTP To Ethereum rate limit parameters are:
+
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
+
+###### A.6.1.1.1.3.5.4.3.2.6 - Operational Configuration [Core]  <!-- UUID: 9e27ffb6-3b4c-418c-a552-1b22437d9069 -->
+
+The documents herein specify the CCTP route and monitoring of the X Layer Spark Savings USDC Diamond PAU.
+
+###### A.6.1.1.1.3.5.4.3.2.6.1 - CCTP Domain Parameters [Core]  <!-- UUID: 3b4fbda9-2255-4698-92a4-c4f59b1e80c7 -->
+
+The CCTP domain parameters for transfers from the X Layer Spark Savings USDC Diamond PAU to Ethereum are:
+
+- Destination domain: `0` (Ethereum).
+- Mint recipient: Ethereum Spark Savings USDC Diamond PAU ALM Proxy (`0x8D719A830b00e5571db00D173505CD56c0Ec224a`), encoded as `bytes32(uint256(uint160(recipient)))`.
+- Both fee caps: `0`.
+
+###### A.6.1.1.1.3.5.4.3.2.6.2 - Monitoring [Core]  <!-- UUID: fbf191f9-45e7-4a36-bd2f-46af33f33bfb -->
+
+Phoenix Labs monitors takes, transfers, CCTP transfers, Morpho vault deposits and withdrawals, and role changes on the Diamond PAU, spUSDC PAU Administered Agent and Spark Savings USDC vault. CCTP transfers to Ethereum are checked to confirm receipt by the Ethereum Spark Savings USDC Diamond PAU ALM Proxy.
+
+###### A.6.1.1.1.3.5.4.3.2.7 - Emergency Protocol [Core]  <!-- UUID: 578fee55-4a4b-4323-b529-8c10140990c2 -->
 
 A revoker may call `removeActor(actor)` on the spUSDC PAU Administered Agent. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both.
 
