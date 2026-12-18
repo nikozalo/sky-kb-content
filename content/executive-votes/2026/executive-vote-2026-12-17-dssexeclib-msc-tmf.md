@@ -1,11 +1,11 @@
 ---
-title: Template - [Executive Vote] Upgrade DssExecLib to v0.1.0, Monthly Settlement Cycle for November 2026, Treasury Management Function Execution, Non-Allocating Agent SubProxy Funds Return, stUSDS BEAM Parameter Updates, Safe Harbor Agreement Update, Prime Agent Proxy Spells - December 17, 2026
-summary: Upgrade DssExecLib to v0.1.0 and enable direct USDS payments from the Surplus Buffer, execute the Monthly Settlement Cycle and Treasury Management Function for November 2026, return non-allocating agents' SubProxy funds, including Genesis Capital, to the Surplus Buffer, adjust stUSDS BEAM parameters, update the Safe Harbor Agreement, and whitelist Prime Agent proxy spells for Spark and Grove.
+title: Template - [Executive Vote] Upgrade DssExecLib to v0.1.0, Monthly Settlement Cycle for November 2026, Treasury Management Function Execution, stUSDS BEAM Parameter Updates, Safe Harbor Agreement Update, Prime Agent Proxy Spells - December 17, 2026
+summary: Upgrade DssExecLib to v0.1.0 and enable direct USDS payments from the Surplus Buffer, execute the Monthly Settlement Cycle and Treasury Management Function for November 2026, adjust stUSDS BEAM parameters, update the Safe Harbor Agreement, and whitelist Prime Agent proxy spells for Spark and Grove.
 date: 2026-12-17T00:00:00.000Z
 address: "$spell_address"
 ---
 
-# [Executive Proposal] Upgrade DssExecLib to v0.1.0, Monthly Settlement Cycle for November 2026, Treasury Management Function Execution, Genesis Capital Return, stUSDS BEAM Parameter Updates, Safe Harbor Agreement Update, Prime Agent Proxy Spells - December 17, 2026
+# [Executive Proposal] Upgrade DssExecLib to v0.1.0, Monthly Settlement Cycle for November 2026, Treasury Management Function Execution, stUSDS BEAM Parameter Updates, Safe Harbor Agreement Update, Prime Agent Proxy Spells - December 17, 2026
 
 The Core Facilitator, Dewiz, and Sidestream have placed an executive proposal into the voting system. SKY holders should vote for this proposal if they support the following alterations to the Sky Protocol.
 
@@ -20,7 +20,6 @@ If this executive proposal passes, the following **actions** will occur within t
 - The Core Spell will use DssExecLib v0.1.0 and enable direct USDS payments from the Surplus Buffer through a one-time Vat permission for UsdsJoin.
 - The Monthly Settlement Cycle for November 2026 will be executed.
 - The Treasury Management Function will be executed, including the transfer to the Core Council Buffer, burning SKY from the Pause Proxy balance, updating LSSKY->SKY staking rewards, and shortening the Smart Burn Engine and LSSKY->USDS rewards cycles.
-- Approximately 50.3 million USDS held in non-allocating agent SubProxies, including Genesis Capital, will be returned to the Surplus Buffer.
 - stUSDS BEAM rate-setter parameters will be updated.
 - The Safe Harbor Agreement will be updated.
 - Prime Agent proxy spells for Spark and Grove will be whitelisted in their respective StarGuard modules.
@@ -91,22 +90,6 @@ If this executive proposal passes, then the Treasury Management Function will be
   - `vestTau`: **90 days**
 - Decrease `splitter.hop` by 175 seconds, from 2,119 seconds to **1,944 seconds**.
 - Decrease `rewardsDuration` in [`REWARDS_LSSKY_USDS`](https://etherscan.io/address/0x38E4254bD82ED5Ee97CD1C4278FAae748d998865) by 175 seconds, from 2,119 seconds to **1,944 seconds**.
-
-### Return Non-Allocating Agent Genesis Capital to the Surplus Buffer
-
-- **Authorization**: [Governance Poll ID 1664](https://vote.sky.money/polling/QmXWrfz5)
-- **Proposal**: [Atlas Edit Weekly Cycle Proposal - Week Of 2026-12-14](https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-14/28602)
-
-If this executive proposal passes, then [`SUBPROXY_METHODS`](https://etherscan.io/address/0x5162489F4FEa651b76c75193387d08aAAC9CB52C) will be used to transfer the complete USDS balances held by the following SubProxies to [`MCD_BLOW2`](https://etherscan.io/address/0x81EFc7Dd25241acd8E5620F177E42F4857A02B79):
-
-- [`CCEA1_SUBPROXY`](https://etherscan.io/address/0x64a2b7CfA832fE83BE6a7C1a67521B350519B9c1)
-- [`AMATSU_SUBPROXY`](https://etherscan.io/address/0xF33B14329e7115dD0B40DBb2985E1A0Df10E3fAa)
-- [`OZONE_SUBPROXY`](https://etherscan.io/address/0x9FE628BFc33f0352Bb1f93168881a9Ef93C8d2CF)
-- [`KEEL_SUBPROXY`](https://etherscan.io/address/0x355CD90Ecb1b409Fdf8b64c4473C3B858dA2c310)
-
-The `blow` function on `MCD_BLOW2` will then be called to add the transferred funds to the Surplus Buffer.
-
-Approximately **50.3 million USDS**, including Genesis Capital, is expected to be returned to the Surplus Buffer through these transfers. The exact amount transferred from each SubProxy will depend on its USDS balance at the time of execution.
 
 ### Update stUSDS BEAM Rate Setter Parameters
 
