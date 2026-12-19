@@ -2,7 +2,7 @@
 title: Template - [Executive Vote] Upgrade DssExecLib to v0.1.0, Monthly Settlement Cycle for November 2026, Treasury Management Function Execution, stUSDS BEAM Parameter Updates, Safe Harbor Agreement Update, Prime Agent Proxy Spells - December 17, 2026
 summary: Upgrade DssExecLib to v0.1.0 and enable direct USDS payments from the Surplus Buffer, execute the Monthly Settlement Cycle and Treasury Management Function for November 2026, adjust stUSDS BEAM parameters, update the Safe Harbor Agreement, and whitelist Prime Agent proxy spells for Spark and Grove.
 date: 2026-12-17T00:00:00.000Z
-address: "$spell_address"
+address: "0x0Ffb7239849a11E6E89fB63052120abA311f026C"
 ---
 
 # [Executive Proposal] Upgrade DssExecLib to v0.1.0, Monthly Settlement Cycle for November 2026, Treasury Management Function Execution, stUSDS BEAM Parameter Updates, Safe Harbor Agreement Update, Prime Agent Proxy Spells - December 17, 2026
